@@ -53,7 +53,7 @@
       --cap-sh: 0 8px 24px rgba(10, 49, 97, 0.08);
       --cap-sh-sm: 0 4px 12px rgba(10, 49, 97, 0.08);
       --cap-r: 16px;
-      --cap-nav-h: 76px;
+      --cap-nav-h: 64px;
     }
 
     html {
@@ -82,7 +82,6 @@
     .cap-page h3,
     .cap-page h4,
     .cap-page .cap-num,
-    .cap-page .cap-brand,
     .cap-page .cap-btn {
       font-family: 'Outfit', system-ui, -apple-system, sans-serif;
       letter-spacing: -0.02em;
@@ -301,59 +300,26 @@
 
     .cap-header__in {
       min-height: var(--cap-nav-h);
-      gap: 10px;
-      padding-top: 8px;
-      padding-bottom: 8px;
-    }
-
-    .cap-brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 700;
-      line-height: 1.15;
-      flex-shrink: 0;
-    }
-
-    .cap-brand__badge {
-      display: grid;
-      place-items: center;
-      width: 42px;
-      height: 42px;
-      border: var(--cap-bw) solid var(--gray-200);
-      border-radius: 12px;
-      background: var(--primary-blue);
-      color: var(--white);
-      font-family: 'Outfit', sans-serif;
-      font-weight: 800;
-      font-size: 15px;
-      box-shadow: var(--cap-sh-sm);
-      flex-shrink: 0;
-    }
-
-    .cap-brand__text strong {
-      display: block;
-      font-size: 16.5px;
-    }
-
-    .cap-brand__text small {
-      display: block;
-      font-size: 11.5px;
-      font-weight: 600;
-      color: var(--gray-600);
+      gap: 0;
+      padding-top: 6px;
+      padding-bottom: 6px;
     }
 
     .cap-menu {
-      gap: 3px;
+      gap: 6px;
       align-items: center;
     }
 
+    .cap-menu .nav-item {
+      min-width: 0;
+    }
+
     .cap-menu .nav-link {
-      padding: 7px 10px !important;
-      border-radius: 10px;
+      padding: 9px 14px !important;
+      border-radius: 8px;
       font-family: 'Outfit', sans-serif;
       font-weight: 700;
-      font-size: 14px;
+      font-size: 15px;
       color: var(--text-dark) !important;
       border: 1px solid transparent;
       white-space: nowrap;
@@ -367,25 +333,44 @@
       color: var(--primary-blue) !important;
     }
 
-    .cap-header__actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-shrink: 0;
+    .cap-burger {
+      border: 1px solid var(--gray-200);
+      border-radius: 8px;
+      background: var(--white);
+      color: var(--primary-blue);
+      padding: 8px 12px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
     }
 
-    .cap-burger {
-      width: 44px;
-      height: 44px;
-      border: var(--cap-bw) solid var(--gray-200);
-      border-radius: 12px;
-      background: var(--gray-100);
-      color: var(--text-dark);
-      font-size: 18px;
-      display: grid;
-      place-items: center;
-      box-shadow: var(--cap-sh-sm);
-      cursor: pointer;
+    .cap-burger:hover,
+    .cap-burger[aria-expanded="true"] {
+      background: var(--blue-tint);
+    }
+
+    .cap-burger i {
+      transition: transform 0.2s ease;
+    }
+
+    .cap-burger[aria-expanded="true"] i {
+      transform: rotate(180deg);
+    }
+
+    @media (max-width: 991.98px) {
+      .cap-header__in {
+        justify-content: flex-end;
+      }
+
+      .cap-menu {
+        align-items: stretch;
+        padding: 8px 0;
+        border-top: 1px solid var(--gray-200);
+      }
+
+      .cap-menu .nav-link {
+        padding: 10px 12px !important;
+      }
     }
 
     .cap-progress {
@@ -396,127 +381,6 @@
       width: 0;
       background: linear-gradient(90deg, var(--primary-blue), var(--red-tint), var(--primary-red), var(--gray-100), var(--blue-tint));
       pointer-events: none;
-    }
-
-    /* Offcanvas Drawer */
-    .cap-offcanvas {
-      background: var(--light-bg);
-      border-left: var(--cap-bw) solid var(--gray-200);
-      max-width: 90vw;
-    }
-
-    .cap-offcanvas__head {
-      border-bottom: var(--cap-bw) solid var(--gray-200);
-      background: var(--white);
-    }
-
-    .cap-close-btn {
-      width: 38px;
-      height: 38px;
-      border: 1px solid var(--gray-200);
-      border-radius: 10px;
-      background: var(--primary-red);
-      color: var(--white);
-      display: grid;
-      place-items: center;
-      box-shadow: var(--cap-sh-sm);
-    }
-
-    .cap-drawer-links {
-      display: grid;
-      gap: 8px;
-    }
-
-    .cap-drawer-links a {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 10px 12px;
-      border: 1px solid var(--gray-200);
-      border-radius: 12px;
-      background: var(--white);
-      font-family: 'Outfit', sans-serif;
-      font-weight: 700;
-      font-size: 15px;
-      box-shadow: var(--cap-sh-sm);
-      transition: transform 0.12s, background 0.12s;
-    }
-
-    .cap-drawer-links a:hover,
-    .cap-drawer-links a.active {
-      background: var(--blue-tint);
-      transform: translate(-1px, -1px);
-    }
-
-    .cap-dnum {
-      display: grid;
-      place-items: center;
-      width: 28px;
-      height: 28px;
-      border: 1px solid var(--gray-200);
-      border-radius: 8px;
-      background: var(--gray-100);
-      font-size: 12px;
-      flex-shrink: 0;
-    }
-
-    /* ---------- Wide-Screen Floating Side Rail ---------- */
-    .cap-rail {
-      position: fixed;
-      left: 16px;
-      top: 50%;
-      transform: translateY(-50%);
-      z-index: 80;
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-    }
-
-    .cap-rail a {
-      width: 36px;
-      height: 36px;
-      border: 1px solid var(--gray-200);
-      border-radius: 10px;
-      background: var(--white);
-      display: grid;
-      place-items: center;
-      font-family: 'Outfit', sans-serif;
-      font-weight: 700;
-      font-size: 12px;
-      position: relative;
-      transition: 0.2s;
-    }
-
-    .cap-rail a span {
-      position: absolute;
-      left: 44px;
-      white-space: nowrap;
-      background: var(--primary-blue);
-      color: var(--white);
-      padding: 4px 10px;
-      border-radius: 8px;
-      font-size: 12.5px;
-      opacity: 0;
-      transform: translateX(-6px);
-      pointer-events: none;
-      transition: 0.2s;
-    }
-
-    .cap-rail a:hover span {
-      opacity: 1;
-      transform: none;
-    }
-
-    .cap-rail a.cap-on {
-      background: var(--cap-c, var(--blue-tint));
-      box-shadow: var(--cap-sh-sm);
-      transform: translateX(4px);
-    }
-
-    @media (max-width: 1599.98px) {
-      .cap-rail {
-        display: none;
-      }
     }
 
     /* ---------- Hero ---------- */
@@ -2190,32 +2054,6 @@
         gap: 6px;
       }
 
-      .cap-brand {
-        gap: 8px;
-      }
-
-      .cap-brand__badge {
-        width: 34px;
-        height: 34px;
-        font-size: 12.5px;
-        border-radius: 10px;
-      }
-
-      .cap-brand__text strong {
-        font-size: 14px;
-      }
-
-      .cap-brand__text small {
-        font-size: 10px;
-      }
-
-      .cap-burger {
-        width: 38px;
-        height: 38px;
-        font-size: 16px;
-        border-radius: 10px;
-      }
-
       .cap-sec {
         padding: 44px 0;
       }
@@ -2707,101 +2545,32 @@
   </style>
 </head>
 
-<body class="cap-page" data-bs-spy="scroll" data-bs-target="#cap-nav-links" data-bs-offset="110" tabindex="0">
+<body class="cap-page" data-bs-spy="scroll" data-bs-target="#cap-nav-links" data-bs-offset="80" tabindex="0">
 
-  <!-- ==================== STICKY SECTION NAVBAR ==================== -->
+  <!-- ==================== PROGRAMME SECTION SUB-NAVIGATION ==================== -->
   <header class="cap-header sticky-top">
-    <nav class="navbar navbar-expand-xl cap-navbar" aria-label="CAP Scheme sections">
+    <nav class="navbar navbar-expand-lg cap-navbar" aria-label="Programme details sections">
       <div class="container container-xxl cap-header__in">
-        <a class="cap-brand" href="#top" aria-label="CAP Scheme Home">
-          <span class="cap-brand__badge">CAP</span>
-          <span class="cap-brand__text">
-            <strong>CAP Scheme</strong>
-            <small>ISO/IEC 17024:2026</small>
-          </span>
-        </a>
+        <button class="cap-burger navbar-toggler d-lg-none ms-auto" type="button" data-bs-toggle="collapse"
+          data-bs-target="#capDesktopNav" aria-controls="capDesktopNav" aria-expanded="false"
+          aria-label="Toggle programme section navigation">
+          <span>Programme sections</span>
+          <i class="fa-solid fa-chevron-down ms-2" aria-hidden="true"></i>
+        </button>
 
-        <!-- Desktop Section Quick-Travel Links -->
         <div class="collapse navbar-collapse justify-content-center" id="capDesktopNav">
           <ul class="navbar-nav cap-menu" id="cap-nav-links">
-            <li class="nav-item"><a class="nav-link" href="#sec-overview">Overview</a></li>
-            <li class="nav-item"><a class="nav-link" href="#sec-jta">JTA</a></li>
             <li class="nav-item"><a class="nav-link" href="#sec-framework">Framework</a></li>
             <li class="nav-item"><a class="nav-link" href="#sec-prerequisites">Prerequisites</a></li>
             <li class="nav-item"><a class="nav-link" href="#sec-criteria">Criteria</a></li>
             <li class="nav-item"><a class="nav-link" href="#sec-exam">Exam</a></li>
-            <li class="nav-item"><a class="nav-link" href="#sec-certification">Certification</a></li>
             <li class="nav-item"><a class="nav-link" href="#sec-marks">Marks</a></li>
-            <li class="nav-item"><a class="nav-link" href="#sec-code">Code</a></li>
-            <li class="nav-item"><a class="nav-link" href="#sec-governance">Governance</a></li>
           </ul>
-        </div>
-
-        <div class="cap-header__actions">
-          <a href="#sec-prerequisites" class="cap-btn cap-btn--sm d-none d-sm-inline-flex">
-            <span>Check Eligibility</span>
-            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-          </a>
-          <button class="cap-burger d-xl-none" type="button" data-bs-toggle="offcanvas"
-            data-bs-target="#capMobileDrawer" aria-controls="capMobileDrawer" aria-label="Open section navigation">
-            <i class="fa-solid fa-bars" aria-hidden="true"></i>
-          </button>
         </div>
       </div>
     </nav>
     <div class="cap-progress" id="capProgress" aria-hidden="true"></div>
   </header>
-
-  <!-- Mobile & Compact-Screen Offcanvas Navigation Drawer (Bootstrap 5.3.9) -->
-  <div class="offcanvas offcanvas-end cap-offcanvas" tabindex="-1" id="capMobileDrawer"
-    aria-labelledby="capMobileDrawerLabel">
-    <div class="offcanvas-header cap-offcanvas__head">
-      <div class="d-flex align-items-center gap-2">
-        <span class="cap-brand__badge">CAP</span>
-        <div>
-          <h2 class="offcanvas-title fs-6 fw-bold mb-0" id="capMobileDrawerLabel">Scheme Sections</h2>
-          <small class="text-muted">Quick travel</small>
-        </div>
-      </div>
-      <button type="button" class="cap-close-btn" data-bs-dismiss="offcanvas" aria-label="Close navigation">
-        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
-      </button>
-    </div>
-    <div class="offcanvas-body cap-offcanvas__body">
-      <nav class="cap-drawer-links" aria-label="Mobile section quick travel">
-        <a href="#sec-overview" data-bs-dismiss="offcanvas"><span class="cap-dnum">01</span>Scheme Overview</a>
-        <a href="#sec-jta" data-bs-dismiss="offcanvas"><span class="cap-dnum">02</span>Job &amp; Task Analysis</a>
-        <a href="#sec-framework" data-bs-dismiss="offcanvas"><span class="cap-dnum">03</span>Competence Framework</a>
-        <a href="#sec-prerequisites" data-bs-dismiss="offcanvas"><span class="cap-dnum">04</span>Prerequisites</a>
-        <a href="#sec-criteria" data-bs-dismiss="offcanvas"><span class="cap-dnum">05</span>Assessment Criteria</a>
-        <a href="#sec-exam" data-bs-dismiss="offcanvas"><span class="cap-dnum">06</span>Exam Specification</a>
-        <a href="#sec-certification" data-bs-dismiss="offcanvas"><span class="cap-dnum">07</span>Certification &amp;
-          CPD</a>
-        <a href="#sec-marks" data-bs-dismiss="offcanvas"><span class="cap-dnum">08</span>Suspension &amp; Marks</a>
-        <a href="#sec-code" data-bs-dismiss="offcanvas"><span class="cap-dnum">09</span>Code of Conduct</a>
-        <a href="#sec-governance" data-bs-dismiss="offcanvas"><span class="cap-dnum">10</span>Scheme Governance</a>
-      </nav>
-      <div class="mt-3 pt-3 border-top border-2 border-dark">
-        <a href="#sec-criteria" class="cap-btn w-100 justify-content-center" data-bs-dismiss="offcanvas">
-          Explore 24 Criteria <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Desktop Wide-Screen Floating Side Rail -->
-  <nav class="cap-rail" id="capRail" aria-label="Section rail navigation">
-    <a href="#sec-overview" style="--cap-c:var(--blue-tint)">01<span>Overview</span></a>
-    <a href="#sec-jta" style="--cap-c:var(--blue-tint)">02<span>JTA</span></a>
-    <a href="#sec-framework" style="--cap-c:var(--gray-100)">03<span>Framework</span></a>
-    <a href="#sec-prerequisites" style="--cap-c:var(--blue-tint)">04<span>Prerequisites</span></a>
-    <a href="#sec-criteria" style="--cap-c:var(--blue-tint)">05<span>Criteria</span></a>
-    <a href="#sec-exam" style="--cap-c:var(--red-tint)">06<span>Exam</span></a>
-    <a href="#sec-certification" style="--cap-c:var(--blue-tint)">07<span>Certification</span></a>
-    <a href="#sec-marks" style="--cap-c:var(--red-tint)">08<span>Marks</span></a>
-    <a href="#sec-code" style="--cap-c:var(--gray-100)">09<span>Code</span></a>
-    <a href="#sec-governance" style="--cap-c:var(--blue-tint)">10<span>Governance</span></a>
-  </nav>
 
   <!-- ==================== HERO SECTION ==================== -->
   <header class="cap-hero" id="top">
@@ -4706,22 +4475,28 @@
         });
       }
 
-      /* ---------- 2. Active Section Highlighting (Navbar, Drawer & Rail) ---------- */
+      /* ---------- 2. Programme Section Navigation ---------- */
       var navLinks = Array.prototype.slice.call(document.querySelectorAll('#cap-nav-links .nav-link'));
-      var drawerLinks = Array.prototype.slice.call(document.querySelectorAll('.cap-drawer-links a'));
-      var railLinks = Array.prototype.slice.call(document.querySelectorAll('#capRail a'));
-      var sections = Array.prototype.slice.call(document.querySelectorAll('main > section[id]'));
+      var sectionMenu = document.getElementById('capDesktopNav');
+      var sectionMenuCollapse = sectionMenu && window.bootstrap
+        ? window.bootstrap.Collapse.getOrCreateInstance(sectionMenu, { toggle: false })
+        : null;
+      var sections = navLinks.map(function (link) {
+        return document.querySelector(link.getAttribute('href'));
+      }).filter(Boolean);
+
+      navLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          if (sectionMenuCollapse && window.matchMedia('(max-width: 991.98px)').matches) {
+            sectionMenuCollapse.hide();
+          }
+        });
+      });
 
       function setActiveSection(id) {
         var href = '#' + id;
         navLinks.forEach(function (a) {
           a.classList.toggle('active', a.getAttribute('href') === href);
-        });
-        drawerLinks.forEach(function (a) {
-          a.classList.toggle('active', a.getAttribute('href') === href);
-        });
-        railLinks.forEach(function (a) {
-          a.classList.toggle('cap-on', a.getAttribute('href') === href);
         });
       }
 
