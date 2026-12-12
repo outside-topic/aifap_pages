@@ -1,0 +1,5031 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certified Accounting Professional (CAP) Scheme | AIFAP</title>
+  <meta name="description"
+    content="Certified Accounting Professional (CAP) Certification Scheme (AIFAP/ISO/IEC 17024:2026/CAP) by the American Institute of Finance & Accounting Professional (AIFAP), USA.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5.3.9 (Latest) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    crossorigin="anonymous">
+
+  <!-- Font Awesome & Swiper -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" crossorigin="anonymous">
+
+  <!-- AIFAP Corporate Brand Styles -->
+  <style>
+    /* =========================================================
+   Certified Accounting Professional (CAP) Scheme
+   AIFAP Corporate Theme · Bootstrap 5.3.9 + Sub-350px Support
+   ========================================================= */
+
+    :root {
+      /* AIFAP corporate brand palette */
+      --cap-ink: #1f2937;
+      --cap-ink2: #4b5563;
+      --cap-mut: #64748b;
+      --cap-paper: #f8f9fa;
+      --cap-indigo: #0A3161;
+      --cap-coral: #B31942;
+      --cap-lime: #eaf1f9;
+      --cap-aqua: #dce9f7;
+      --cap-sun: #fce8ed;
+      --cap-pink: #f8e3e9;
+      --cap-mint: #e7eff8;
+      --cap-orange: #d12250;
+      --cap-bw: 1px;
+      --cap-sh: 0 8px 28px rgba(10, 49, 97, 0.09);
+      --cap-sh-sm: 0 4px 14px rgba(10, 49, 97, 0.10);
+      --cap-r: 16px;
+      --cap-nav-h: 76px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body.cap-page {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: var(--cap-ink);
+      background: var(--cap-paper);
+      font-size: 16.5px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    .cap-page *,
+    .cap-page *::before,
+    .cap-page *::after {
+      box-sizing: border-box;
+    }
+
+    .cap-page h1,
+    .cap-page h2,
+    .cap-page h3,
+    .cap-page h4,
+    .cap-page .cap-num,
+    .cap-page .cap-brand,
+    .cap-page .cap-btn {
+      font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    .cap-page h1,
+    .cap-page h2,
+    .cap-page h3,
+    .cap-page h4 {
+      font-weight: 700;
+      line-height: 1.12;
+    }
+
+    .cap-page a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Prevent flex/grid blowout on ultra-small displays */
+    .cap-page .row>*,
+    .cap-box,
+    .cap-bento>*,
+    .cap-flow>*,
+    .cap-levels>*,
+    .cap-stairs>*,
+    .cap-sum>*,
+    .cap-steps>* {
+      min-width: 0;
+    }
+
+    /* ---------- Shared Neo-Brutal Pieces ---------- */
+    .cap-sec {
+      padding: 96px 0;
+      position: relative;
+      scroll-margin-top: calc(var(--cap-nav-h) + 18px);
+    }
+
+    .cap-box {
+      background: #fff;
+      border: var(--cap-bw) solid var(--cap-ink);
+      border-radius: var(--cap-r);
+      box-shadow: var(--cap-sh);
+    }
+
+    .cap-lift {
+      position: relative;
+      top: 0;
+      left: 0;
+      transition: all linear 0.3s;
+    }
+
+    .cap-lift:hover {
+      transform: translateY(-3px);
+      box-shadow: 9px 9px 0 var(--cap-ink);
+    }
+
+    .cap-num {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 14.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .cap-num b {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border: var(--cap-bw) solid var(--cap-ink);
+      border-radius: 13px;
+      background: var(--cap-c, var(--cap-sun));
+      font-size: 17px;
+      box-shadow: var(--cap-sh-sm);
+      flex-shrink: 0;
+    }
+
+    .cap-title {
+      font-size: clamp(32px, 4.8vw, 60px);
+      margin: 16px 0 16px;
+    }
+
+    .cap-title mark {
+      background: var(--cap-c, var(--cap-lime));
+      color: inherit;
+      padding: 0 0.18em;
+      border-radius: 10px;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+
+    .cap-lede {
+      font-size: clamp(16.5px, 1.45vw, 19.5px);
+      color: var(--cap-ink2);
+      max-width: 820px;
+    }
+
+    .cap-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 13px;
+      border: 2px solid var(--cap-ink);
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 13px;
+      background: var(--cap-c, #fff);
+      color: var(--cap-ink);
+      max-width: 100%;
+      white-space: normal;
+      line-height: 1.3;
+    }
+
+    .cap-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 13px 22px;
+      border: var(--cap-bw) solid var(--cap-ink);
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 15.5px;
+      background: var(--cap-c, var(--cap-lime));
+      color: var(--cap-ink) !important;
+      box-shadow: var(--cap-sh-sm);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      cursor: pointer;
+    }
+
+    .cap-btn--sm {
+      padding: 9px 15px;
+      font-size: 14px;
+      border-radius: 12px;
+    }
+
+    .cap-btn--white {
+      --cap-c: #fff;
+    }
+
+    .cap-btn:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--cap-ink);
+    }
+
+    .cap-btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 var(--cap-ink);
+    }
+
+    .cap-check {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 10px;
+    }
+
+    .cap-check li {
+      position: relative;
+      padding-left: 34px;
+    }
+
+    .cap-check li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 2px;
+      width: 24px;
+      height: 24px;
+      border: 2px solid var(--cap-ink);
+      border-radius: 8px;
+      background: var(--cap-c, var(--cap-lime));
+      color: var(--cap-ink);
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 13px;
+    }
+
+    .cap-check--x li::before {
+      content: "!";
+      background: var(--cap-coral);
+      color: #fff;
+    }
+
+    .cap-check--dark li::before {
+      border-color: var(--cap-lime);
+    }
+
+    /* ---------- Header & Navbar ---------- */
+    .cap-header {
+      background: var(--cap-paper);
+      border-bottom: var(--cap-bw) solid var(--cap-ink);
+      z-index: 1030;
+    }
+
+    .cap-navbar {
+      padding: 0;
+    }
+
+    .cap-header__in {
+      min-height: var(--cap-nav-h);
+      gap: 10px;
+      padding-top: 8px;
+      padding-bottom: 8px;
+    }
+
+    .cap-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      line-height: 1.15;
+      flex-shrink: 0;
+    }
+
+    .cap-brand__badge {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border: var(--cap-bw) solid var(--cap-ink);
+      border-radius: 12px;
+      background: var(--cap-indigo);
+      color: var(--cap-lime);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      box-shadow: 3px 3px 0 var(--cap-ink);
+      flex-shrink: 0;
+    }
+
+    .cap-brand__text strong {
+      display: block;
+      font-size: 16.5px;
+    }
+
+    .cap-brand__text small {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--cap-mut);
+    }
+
+    .cap-menu {
+      gap: 3px;
+      align-items: center;
+    }
+
+    .cap-menu .nav-link {
+      padding: 7px 10px !important;
+      border-radius: 10px;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--cap-ink) !important;
+      border: 2px solid transparent;
+      white-space: nowrap;
+      transition: background 0.15s, border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .cap-menu .nav-link:hover,
+    .cap-menu .nav-link.active {
+      border-color: var(--cap-ink);
+      background: var(--cap-lime);
+      box-shadow: 2px 2px 0 var(--cap-ink);
+    }
+
+    .cap-header__actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .cap-burger {
+      width: 44px;
+      height: 44px;
+      border: var(--cap-bw) solid var(--cap-ink);
+      border-radius: 12px;
+      background: var(--cap-sun);
+      color: var(--cap-ink);
+      font-size: 18px;
+      display: grid;
+      place-items: center;
+      box-shadow: 3px 3px 0 var(--cap-ink);
+      cursor: pointer;
+    }
+
+    .cap-progress {
+      position: absolute;
+      left: 0;
+      bottom: -3px;
+      height: 5px;
+      width: 0;
+      background: linear-gradient(90deg, #0A3161, #134e96, #B31942);
+      pointer-events: none;
+    }
+
+    /* Offcanvas Drawer */
+    .cap-offcanvas {
+      background: var(--cap-paper);
+      border-left: var(--cap-bw) solid var(--cap-ink);
+      max-width: 90vw;
+    }
+
+    .cap-offcanvas__head {
+      border-bottom: var(--cap-bw) solid var(--cap-ink);
+      background: #fff;
+    }
+
+    .cap-close-btn {
+      width: 38px;
+      height: 38px;
+      border: 2px solid var(--cap-ink);
+      border-radius: 10px;
+      background: var(--cap-coral);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      box-shadow: 2px 2px 0 var(--cap-ink);
+    }
+
+    .cap-drawer-links {
+      display: grid;
+      gap: 8px;
+    }
+
+    .cap-drawer-links a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border: 2px solid var(--cap-ink);
+      border-radius: 12px;
+      background: #fff;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      box-shadow: 3px 3px 0 var(--cap-ink);
+      transition: transform 0.12s, background 0.12s;
+    }
+
+    .cap-drawer-links a:hover,
+    .cap-drawer-links a.active {
+      background: var(--cap-lime);
+      transform: translate(-1px, -1px);
+    }
+
+    .cap-dnum {
+      display: grid;
+      place-items: center;
+      width: 28px;
+      height: 28px;
+      border: 2px solid var(--cap-ink);
+      border-radius: 8px;
+      background: var(--cap-sun);
+      font-size: 12px;
+      flex-shrink: 0;
+    }
+
+    /* ---------- Wide-Screen Floating Side Rail ---------- */
+    .cap-rail {
+      position: fixed;
+      left: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 80;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .cap-rail a {
+      width: 36px;
+      height: 36px;
+      border: 2px solid var(--cap-ink);
+      border-radius: 10px;
+      background: #fff;
+      display: grid;
+      place-items: center;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      position: relative;
+      transition: 0.2s;
+    }
+
+    .cap-rail a span {
+      position: absolute;
+      left: 44px;
+      white-space: nowrap;
+      background: var(--cap-ink);
+      color: #fff;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      opacity: 0;
+      transform: translateX(-6px);
+      pointer-events: none;
+      transition: 0.2s;
+    }
+
+    .cap-rail a:hover span {
+      opacity: 1;
+      transform: none;
+    }
+
+    .cap-rail a.cap-on {
+      background: var(--cap-c, var(--cap-lime));
+      box-shadow: 3px 3px 0 var(--cap-ink);
+      transform: translateX(4px);
+    }
+
+    @media (max-width: 1599.98px) {
+      .cap-rail {
+        display: none;
+      }
+    }
+
+    /* ---------- Hero ---------- */
+    .cap-hero {
+      position: relative;
+      background: var(--cap-indigo);
+      color: #fff;
+      border-bottom: var(--cap-bw) solid var(--cap-ink);
+      overflow: hidden;
+      padding: 72px 0 0;
+    }
+
+    .cap-hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.2) 1.5px, transparent 1.5px);
+      background-size: 22px 22px;
+      pointer-events: none;
+    }
+
+    .cap-hero .container-xxl {
+      position: relative;
+      z-index: 2;
+    }
+
+    .cap-hero__ref {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .cap-hero h1 {
+      font-size: clamp(36px, 6.4vw, 86px);
+      line-height: 0.98;
+      margin: 22px 0 20px;
+      color: #fff;
+      overflow-wrap: break-word;
+    }
+
+    .cap-hero h1 .cap-hl {
+      display: inline-block;
+      background: var(--cap-lime);
+      color: var(--cap-ink);
+      padding: 0 0.14em;
+      border: var(--cap-bw) solid var(--cap-ink);
+      border-radius: 16px;
+      box-shadow: 6px 6px 0 var(--cap-ink);
+      transform: rotate(-1.5deg);
+      max-width: 100%;
+    }
+
+    .cap-hero__lede {
+      font-size: clamp(16.5px, 1.6vw, 21px);
+      max-width: 650px;
+      color: rgba(255, 255, 255, 0.93);
+    }
+
+    .cap-hero__meta {
+      margin-top: 20px;
+      font-weight: 700;
+      color: var(--cap-sun);
+    }
+
+    .cap-hero__btns {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+    }
+
+    .cap-hero__art {
+      position: relative;
+      min-height: 430px;
+    }
+
+    .cap-seal {
+      position: absolute;
+      right: 4%;
+      top: 0;
+      width: min(300px, 72vw);
+      aspect-ratio: 1;
+    }
+
+    .cap-seal svg {
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+    }
+
+    .cap-seal__rot {
+      transform-origin: 50% 50%;
+      animation: capSpin 22s linear infinite;
+    }
+
+    @keyframes capSpin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .cap-seal__core {
+      position: absolute;
+      inset: 23%;
+      border: var(--cap-bw) solid var(--cap-ink);
+      border-radius: 50%;
+      background: var(--cap-sun);
+      color: var(--cap-ink);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      box-shadow: 6px 6px 0 var(--cap-ink);
+      padding: 6px;
+    }
+
+    .cap-seal__core b {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(32px, 3.8vw, 46px);
+      line-height: 1;
+      display: block;
+    }
+
+    .cap-seal__core span {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      display: block;
+      margin-top: 4px;
+    }
+
+    .cap-sticker {
+      position: absolute;
+      color: var(--cap-ink);
+      padding: 15px 18px;
+      width: 255px;
+    }
+
+    .cap-sticker small {
+      font-weight: 700;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .cap-sticker h3 {
+      font-size: 20px;
+      margin: 4px 0;
+    }
+
+    .cap-sticker p {
+      font-size: 13.5px;
+      color: var(--cap-ink2);
+      margin: 0;
+    }
+
+    .cap-sticker--1 {
+      left: 0;
+      top: 195px;
+      background: var(--cap-aqua);
+      transform: rotate(-3.5deg);
+    }
+
+    .cap-sticker--2 {
+      left: 215px;
+      top: 295px;
+      background: var(--cap-pink);
+      transform: rotate(2.5deg);
+    }
+
+    .cap-marquee {
+      margin-top: 64px;
+      background: var(--cap-lime);
+      color: var(--cap-ink);
+      border-top: var(--cap-bw) solid var(--cap-ink);
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .cap-marquee__track {
+      display: inline-flex;
+      padding: 14px 0;
+      will-change: transform;
+      animation: capMarquee 32s linear infinite;
+    }
+
+    @keyframes capMarquee {
+      from {
+        transform: translateX(0);
+      }
+
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    .cap-marquee__track span {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      padding: 0 22px;
+      display: inline-flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .cap-marquee__track span::after {
+      content: "✦";
+      color: var(--cap-indigo);
+    }
+
+    /* ---------- 1. Overview Bento & Tables ---------- */
+    .cap-bento {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 20px;
+    }
+
+    .cap-bento>* {
+      padding: 26px;
+    }
+
+    .cap-bento h3 {
+      font-size: 23px;
+      margin-bottom: 10px;
+    }
+
+    .cap-bento p {
+      color: var(--cap-ink2);
+      margin-bottom: 0;
+    }
+
+    .cap-b-purpose {
+      grid-column: span 3;
+      background: var(--cap-indigo) !important;
+      color: #fff;
+    }
+
+    .cap-b-purpose p {
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .cap-b-scope {
+      grid-column: span 3;
+      background: var(--cap-coral) !important;
+      color: #fff;
+    }
+
+    .cap-b-scope p {
+      color: rgba(255, 255, 255, 0.93);
+    }
+
+    .cap-b-owner {
+      grid-column: span 2;
+      background: var(--cap-lime) !important;
+    }
+
+    .cap-b-valid {
+      grid-column: span 2;
+      background: var(--cap-sun) !important;
+      display: flex;
+      flex-direction: column;
+      /* justify-content: center; */
+    }
+
+    .cap-b-valid .cap-big {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 68px;
+      line-height: 0.9;
+    }
+
+    .cap-b-valid .cap-big small {
+      font-size: 26px;
+      margin-left: 4px;
+    }
+
+    .cap-b-cbc {
+      grid-column: span 2;
+      background: var(--cap-aqua) !important;
+    }
+
+    .cap-b-cbc .cap-check {
+      font-size: 14.5px;
+    }
+
+    .cap-b-norm {
+      grid-column: span 6;
+    }
+
+    .cap-ic {
+      font-size: 26px;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .cap-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .cap-chips span {
+      padding: 6px 12px;
+      border: 2px solid var(--cap-ink);
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 13px;
+      background: var(--cap-c, #fff);
+    }
+
+    .cap-levels {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+
+    .cap-level {
+      padding: 28px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cap-level__n {
+      position: absolute;
+      right: 8px;
+      top: -22px;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 150px;
+      line-height: 1;
+      color: rgba(13, 13, 26, 0.08);
+      pointer-events: none;
+    }
+
+    .cap-level h3 {
+      font-size: 28px;
+      margin: 12px 0 10px;
+    }
+
+    .cap-level p {
+      color: var(--cap-ink2);
+      margin-bottom: 14px;
+      max-width: 440px;
+    }
+
+    /* Shared Tabulation Styling */
+    .cap-table-box {
+      overflow: hidden;
+      padding: 0 !important;
+    }
+
+    .cap-table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+
+    .cap-table th,
+    .cap-table td {
+      padding: 14px 16px;
+      border-bottom: 2px solid var(--cap-ink);
+      vertical-align: top;
+      font-size: 15px;
+      color: var(--cap-ink);
+      background: transparent;
+    }
+
+    .cap-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .cap-table thead th {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      background: var(--cap-sun);
+      border-bottom: var(--cap-bw) solid var(--cap-ink);
+    }
+
+    .cap-table thead th+th,
+    .cap-table td+td {
+      border-left: 2px solid var(--cap-ink);
+    }
+
+    /* ---------- 2. JTA ---------- */
+    .cap-jta {
+      background: #fff;
+      border-top: var(--cap-bw) solid var(--cap-ink);
+      border-bottom: var(--cap-bw) solid var(--cap-ink);
+    }
+
+    .cap-flow {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin: 36px 0;
+    }
+
+    .cap-flow__step {
+      padding: 22px;
+      background: var(--cap-c, #fff) !important;
+      position: relative;
+    }
+
+    .cap-flow__n {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 32px;
+      line-height: 1;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .cap-flow__step h4 {
+      font-size: 19px;
+      margin-bottom: 8px;
+    }
+
+    .cap-flow__step p {
+      font-size: 14.5px;
+      color: var(--cap-ink2);
+      margin: 0;
+    }
+
+    .cap-role {
+      padding: 26px;
+    }
+
+    .cap-dom-tag {
+      display: inline-grid;
+      place-items: center;
+      min-width: 34px;
+      padding: 2px 7px;
+      border: 2px solid var(--cap-ink);
+      border-radius: 8px;
+      background: var(--cap-c, var(--cap-lime));
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 13px;
+      margin-right: 6px;
+    }
+
+    .cap-jta-table.is-focus-l1 .col-l2 {
+      opacity: 0.35;
+    }
+
+    .cap-jta-table.is-focus-l2 .col-l1 {
+      opacity: 0.35;
+    }
+
+    /* ---------- 3. Competence Framework ---------- */
+    .cap-stairs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      align-items: end;
+    }
+
+    .cap-stair {
+      padding: 22px;
+      min-height: var(--cap-h);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    .cap-stair b {
+      font-family: 'Outfit', sans-serif;
+      font-size: 48px;
+      line-height: 1;
+      display: block;
+    }
+
+    .cap-stair h4 {
+      font-size: 20px;
+      margin: 6px 0 2px;
+    }
+
+    .cap-stair em {
+      font-style: normal;
+      font-weight: 700;
+      font-size: 12.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      opacity: 0.78;
+    }
+
+    .cap-stair p {
+      font-size: 14.5px;
+      margin: 10px 0 0;
+    }
+
+    .cap-stair .cap-pill {
+      margin-top: 12px;
+      align-self: flex-start;
+      background: #fff;
+    }
+
+    .cap-weights {
+      padding: 32px;
+    }
+
+    .cap-toggle {
+      display: inline-flex;
+      flex-wrap: wrap;
+      border: var(--cap-bw) solid var(--cap-ink);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--cap-sh-sm);
+      background: #fff;
+      max-width: 100%;
+    }
+
+    .cap-toggle button {
+      border: 0;
+      background: transparent;
+      padding: 10px 18px;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--cap-ink);
+      transition: 0.18s;
+      cursor: pointer;
+    }
+
+    .cap-toggle button+button {
+      border-left: var(--cap-bw) solid var(--cap-ink);
+    }
+
+    .cap-toggle button.cap-on {
+      background: var(--cap-ink);
+      color: var(--cap-lime);
+    }
+
+    .cap-wbars {
+      display: grid;
+      gap: 12px;
+    }
+
+    .cap-wbar {
+      display: grid;
+      grid-template-columns: minmax(150px, 250px) 1fr 56px;
+      gap: 12px;
+      align-items: center;
+      font-size: 14.5px;
+      font-weight: 700;
+    }
+
+    .cap-wbar__track {
+      height: 26px;
+      border: 2px solid var(--cap-ink);
+      border-radius: 10px;
+      background: #f8f9fa;
+      overflow: hidden;
+    }
+
+    .cap-wbar__fill {
+      height: 100%;
+      background: var(--cap-c);
+      border-right: 2px solid var(--cap-ink);
+      width: 0;
+      transition: width 0.65s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    .cap-wbar__v {
+      font-family: 'Outfit', sans-serif;
+      font-size: 19px;
+      text-align: right;
+    }
+
+    .cap-ethics-note {
+      padding: 12px 16px;
+      border: 2px dashed var(--cap-ink);
+      border-radius: 12px;
+      background: #ffffff;
+      font-size: 14.5px;
+    }
+
+    .cap-donut {
+      position: relative;
+      width: 100%;
+      max-width: 270px;
+      margin: 0 auto;
+      aspect-ratio: 1;
+    }
+
+    .cap-donut svg {
+      width: 100%;
+      height: 100%;
+      transform: rotate(-90deg);
+    }
+
+    .cap-donut circle {
+      fill: none;
+      stroke-width: 20;
+      transition: stroke-dasharray 0.7s ease, stroke-dashoffset 0.7s ease;
+    }
+
+    .cap-donut__c {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .cap-donut__c b {
+      font-family: 'Outfit', sans-serif;
+      font-size: 40px;
+      line-height: 1;
+      display: block;
+    }
+
+    .cap-donut__c span {
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--cap-mut);
+      display: block;
+      margin-top: 4px;
+    }
+
+    .cap-attrs {
+      margin-top: 26px;
+      padding: 26px;
+      background: var(--cap-pink) !important;
+    }
+
+    .cap-attrs h3 {
+      font-size: 22px;
+      margin-bottom: 6px;
+    }
+
+    /* ---------- 4. Prerequisites ---------- */
+    .cap-prereq {
+      background: var(--cap-lime);
+      border-top: var(--cap-bw) solid var(--cap-ink);
+      border-bottom: var(--cap-bw) solid var(--cap-ink);
+    }
+
+    .cap-lvhead {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 34px 0 18px;
+      flex-wrap: wrap;
+    }
+
+    .cap-lvhead h3 {
+      font-size: clamp(20px, 2.2vw, 26px);
+      margin: 0;
+    }
+
+    .cap-ticket {
+      display: flex;
+      height: 100%;
+      overflow: hidden;
+      padding: 0 !important;
+    }
+
+    .cap-ticket__l {
+      flex: none;
+      width: 82px;
+      background: var(--cap-c);
+      border-right: var(--cap-bw) dashed var(--cap-ink);
+      display: grid;
+      place-items: center;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 46px;
+    }
+
+    .cap-ticket__r {
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .cap-ticket__r small {
+      font-weight: 700;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--cap-mut);
+    }
+
+    .cap-ticket__r h4 {
+      font-size: 18px;
+      line-height: 1.3;
+      margin: 0;
+    }
+
+    .cap-ticket__r p {
+      font-size: 15px;
+      color: var(--cap-ink2);
+      margin: 0;
+    }
+
+    .cap-ticket__r p b {
+      color: var(--cap-ink);
+    }
+
+    .cap-defs {
+      padding: 22px 26px;
+      margin-top: 28px;
+    }
+
+    .cap-defs p {
+      font-size: 15px;
+      color: var(--cap-ink2);
+      margin: 0;
+    }
+
+    .cap-defs p+p {
+      margin-top: 8px;
+    }
+
+    .cap-evid {
+      padding: 26px;
+      height: 100%;
+    }
+
+    .cap-evid h3 {
+      font-size: 22px;
+    }
+
+    .cap-bigstat {
+      padding: 24px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .cap-bigstat b {
+      font-family: 'Outfit', sans-serif;
+      font-size: 56px;
+      line-height: 0.95;
+    }
+
+    .cap-bigstat h4 {
+      font-size: 19px;
+      margin: 0;
+    }
+
+    .cap-bigstat p {
+      font-size: 14.5px;
+      color: var(--cap-ink2);
+      margin: 0;
+    }
+
+    /* ---------- 5. Assessment Criteria Explorer ---------- */
+    .cap-dpick {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 32px 0 24px;
+    }
+
+    .cap-dpick button {
+      border: var(--cap-bw) solid var(--cap-ink);
+      border-radius: 14px;
+      background: #fff;
+      padding: 10px 15px;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 14.5px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
+      color: var(--cap-ink);
+      cursor: pointer;
+    }
+
+    .cap-dpick button i {
+      font-style: normal;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--cap-c);
+      border: 2px solid var(--cap-ink);
+      flex-shrink: 0;
+    }
+
+    .cap-dpick button:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: var(--cap-sh-sm);
+    }
+
+    .cap-dpick button.cap-on {
+      background: var(--cap-c);
+      box-shadow: var(--cap-sh-sm);
+      transform: translate(-2px, -2px);
+    }
+
+    .cap-dpanel {
+      display: none;
+    }
+
+    .cap-dpanel.cap-on {
+      display: block;
+    }
+
+    .cap-dpanel__head {
+      padding: 28px;
+      background: var(--cap-c) !important;
+      margin-bottom: 20px;
+    }
+
+    .cap-dpanel__head--light {
+      color: #fff;
+    }
+
+    .cap-dpanel__head small {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: 0.08em;
+    }
+
+    .cap-dpanel__head h3 {
+      font-size: clamp(24px, 3vw, 36px);
+      margin: 6px 0 12px;
+    }
+
+    .cap-dpanel__head p {
+      font-size: 17px;
+      max-width: 880px;
+      margin: 0;
+    }
+
+    .cap-dpanel__w {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+
+    .cap-dpanel__w span {
+      background: #fff;
+      color: var(--cap-ink);
+      border: 2px solid var(--cap-ink);
+      border-radius: 10px;
+      padding: 5px 12px;
+      font-weight: 700;
+      font-size: 13.5px;
+    }
+
+    .cap-crit {
+      display: grid;
+      gap: 12px;
+    }
+
+    .cap-crit__row {
+      display: grid;
+      grid-template-columns: 74px 1fr 225px;
+      gap: 16px;
+      align-items: center;
+      padding: 16px 20px;
+    }
+
+    .cap-crit__code {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 17px;
+      background: var(--cap-c);
+      color: var(--cap-ink);
+      border: 2px solid var(--cap-ink);
+      border-radius: 10px;
+      text-align: center;
+      padding: 6px 0;
+    }
+
+    .cap-crit__txt {
+      font-size: 15.5px;
+      font-weight: 500;
+    }
+
+    .cap-crit__items {
+      display: grid;
+      gap: 6px;
+    }
+
+    .cap-crit__lv {
+      display: grid;
+      grid-template-columns: 30px 1fr 26px;
+      gap: 8px;
+      align-items: center;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    .cap-crit__bar {
+      height: 14px;
+      border: 2px solid var(--cap-ink);
+      border-radius: 6px;
+      background: #f8f9fa;
+      overflow: hidden;
+    }
+
+    .cap-crit__bar i {
+      display: block;
+      height: 100%;
+      background: var(--cap-ink);
+    }
+
+    .cap-crit__lv--2 .cap-crit__bar i {
+      background: var(--cap-indigo);
+    }
+
+    .cap-crit__lv b {
+      text-align: right;
+      font-family: 'Outfit', sans-serif;
+      font-size: 15px;
+    }
+
+    .cap-crit__na {
+      color: var(--cap-mut);
+    }
+
+    .cap-pi {
+      padding: 24px;
+      margin-top: 20px;
+      background: #ffffff !important;
+    }
+
+    .cap-pi h4 {
+      font-size: 19px;
+      margin-bottom: 14px;
+    }
+
+    .cap-pi .cap-check {
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 26px;
+      font-size: 15px;
+    }
+
+    .cap-crit-note {
+      font-size: 14px;
+      color: var(--cap-mut);
+      margin-top: 14px;
+    }
+
+    .cap-sum {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 32px;
+    }
+
+    .cap-sum__card {
+      padding: 24px;
+      display: grid;
+      grid-template-columns: auto repeat(3, 1fr);
+      gap: 16px;
+      align-items: center;
+    }
+
+    .cap-sum__card h4 {
+      font-size: 20px;
+      margin: 0;
+    }
+
+    .cap-sum__card div {
+      text-align: center;
+    }
+
+    .cap-sum__card b {
+      font-family: 'Outfit', sans-serif;
+      font-size: 40px;
+      line-height: 1;
+      display: block;
+    }
+
+    .cap-sum__card span {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+    }
+
+    /* ---------- 6. Exam ---------- */
+    .cap-exam {
+      background: var(--cap-ink);
+      color: #fff;
+      border-top: var(--cap-bw) solid var(--cap-ink);
+    }
+
+    .cap-exam .cap-lede {
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .cap-exam .cap-box {
+      color: var(--cap-ink);
+      box-shadow: 6px 6px 0 var(--cap-lime);
+    }
+
+    .cap-spec {
+      overflow: hidden;
+      padding: 0 !important;
+    }
+
+    .cap-spec table {
+      min-width: 620px;
+    }
+
+    .cap-spec th,
+    .cap-spec td {
+      padding: 15px 18px;
+      border-bottom: 2px solid var(--cap-ink);
+      vertical-align: top;
+      font-size: 15px;
+      text-align: left;
+      background: #fff;
+      color: var(--cap-ink);
+    }
+
+    .cap-spec tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .cap-spec thead th {
+      font-family: 'Outfit', sans-serif;
+      font-size: 15px;
+      background: var(--cap-sun);
+      border-bottom: var(--cap-bw) solid var(--cap-ink);
+    }
+
+    .cap-spec thead th:nth-child(2) {
+      background: var(--cap-aqua);
+    }
+
+    .cap-spec thead th:nth-child(3) {
+      background: var(--cap-pink);
+    }
+
+    .cap-spec td:first-child {
+      font-weight: 700;
+      width: 30%;
+    }
+
+    .cap-spec td+td,
+    .cap-spec th+th {
+      border-left: 2px solid var(--cap-ink);
+    }
+
+    .cap-mix {
+      padding: 26px;
+      height: 100%;
+    }
+
+    .cap-mix h3 {
+      font-size: 22px;
+      margin-bottom: 16px;
+    }
+
+    .cap-mix h4 {
+      font-size: 15.5px;
+      margin: 14px 0 8px;
+    }
+
+    .cap-stack {
+      display: flex;
+      height: 44px;
+      border: 2px solid var(--cap-ink);
+      border-radius: 12px;
+      overflow: hidden;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .cap-stack span {
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      border-right: 2px solid var(--cap-ink);
+    }
+
+    .cap-stack span:last-child {
+      border-right: 0;
+    }
+
+    .cap-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 16px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .cap-legend i {
+      display: inline-block;
+      width: 14px;
+      height: 14px;
+      border: 2px solid var(--cap-ink);
+      border-radius: 4px;
+      margin-right: 6px;
+      vertical-align: -2px;
+    }
+
+    .cap-pass {
+      padding: 26px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .cap-pass__row {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .cap-pass__row b {
+      font-family: 'Outfit', sans-serif;
+      font-size: 46px;
+      line-height: 0.95;
+    }
+
+    .cap-pass__row span {
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    .cap-steps {
+      counter-reset: capstep;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      padding: 0;
+      margin: 0;
+    }
+
+    .cap-steps li {
+      counter-increment: capstep;
+      list-style: none;
+      padding: 22px;
+      font-size: 15px;
+    }
+
+    .cap-steps li::before {
+      content: counter(capstep, decimal-leading-zero);
+      display: block;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 32px;
+      line-height: 1;
+      margin-bottom: 10px;
+      color: var(--cap-indigo);
+    }
+
+    .cap-info {
+      padding: 22px;
+      height: 100%;
+    }
+
+    .cap-info h4 {
+      font-size: 18.5px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .cap-info h4 span {
+      width: 34px;
+      height: 34px;
+      border: 2px solid var(--cap-ink);
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: var(--cap-c);
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+
+    .cap-info p {
+      font-size: 14.5px;
+      color: var(--cap-ink2);
+      margin: 0;
+    }
+
+    .cap-remote {
+      margin-top: 52px;
+    }
+
+    .cap-remote__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+
+    .cap-remote__head h3 {
+      font-size: clamp(24px, 2.8vw, 34px);
+      color: #fff;
+      margin: 0;
+    }
+
+    .cap-remote__head p {
+      color: rgba(255, 255, 255, 0.82);
+      max-width: 650px;
+      margin: 6px 0 0;
+    }
+
+    .cap-rcard {
+      padding: 24px;
+      min-height: 195px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background: var(--cap-c) !important;
+    }
+
+    .cap-rcard b {
+      font-family: 'Outfit', sans-serif;
+      font-size: 28px;
+      line-height: 1;
+    }
+
+    .cap-rcard p {
+      font-size: 15px;
+      font-weight: 500;
+      margin: 0;
+    }
+
+    .cap-swiper--remote .swiper-pagination-bullet {
+      width: 12px;
+      height: 12px;
+      background: rgba(255, 255, 255, 0.4);
+      opacity: 1;
+      border: 2px solid #fff;
+    }
+
+    .cap-swiper--remote .swiper-pagination-bullet-active {
+      background: var(--cap-lime);
+      border-color: var(--cap-lime);
+    }
+
+    /* ---------- 7. Certification Lifecycle ---------- */
+    .cap-life {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      position: relative;
+      display: grid;
+      gap: 24px;
+      --cap-p: 0;
+    }
+
+    .cap-life::before {
+      content: "";
+      position: absolute;
+      left: 27px;
+      top: 26px;
+      bottom: 26px;
+      width: 5px;
+      background: rgba(13, 13, 26, 0.14);
+      border-radius: 4px;
+    }
+
+    .cap-life::after {
+      content: "";
+      position: absolute;
+      left: 27px;
+      top: 26px;
+      width: 5px;
+      height: calc((100% - 52px) * var(--cap-p));
+      background: var(--cap-indigo);
+      border-radius: 4px;
+    }
+
+    .cap-lstep {
+      position: relative;
+      padding-left: 78px;
+    }
+
+    .cap-life__dot {
+      position: absolute;
+      left: 0;
+      top: 4px;
+      width: 56px;
+      height: 56px;
+      border: var(--cap-bw) solid var(--cap-ink);
+      border-radius: 16px;
+      background: var(--cap-c, var(--cap-lime));
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      box-shadow: var(--cap-sh-sm);
+      z-index: 2;
+    }
+
+    .cap-life__card {
+      padding: 24px 26px;
+    }
+
+    .cap-life__card h3 {
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+
+    /* ---------- 8. Marks & Status ---------- */
+    .cap-card {
+      padding: 26px;
+    }
+
+    .cap-card h3 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    /* ---------- 9. Code of Conduct ---------- */
+    .cap-code {
+      background: #fff;
+      border-top: var(--cap-bw) solid var(--cap-ink);
+      border-bottom: var(--cap-bw) solid var(--cap-ink);
+    }
+
+    .cap-pcard {
+      padding: 26px;
+      height: 100%;
+      background: var(--cap-c) !important;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cap-pcard__n {
+      display: inline-grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border: 2px solid var(--cap-ink);
+      border-radius: 12px;
+      background: #fff;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+    }
+
+    .cap-pcard h3 {
+      font-size: 22px;
+      margin: 0;
+    }
+
+    .cap-pcard p {
+      font-size: 15px;
+      color: var(--cap-ink);
+      margin: 0;
+    }
+
+    .cap-commit {
+      padding: 26px;
+      background: var(--cap-paper) !important;
+    }
+
+    .cap-commit h3 {
+      font-size: 22px;
+    }
+
+    /* ---------- 10. Governance & CTA ---------- */
+    .cap-gov {
+      padding: 26px;
+      background: #fff;
+    }
+
+    .cap-gov__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .cap-gov__head b {
+      font-family: 'Outfit', sans-serif;
+      font-size: 22px;
+      background: var(--cap-c);
+      border: 2px solid var(--cap-ink);
+      border-radius: 10px;
+      padding: 3px 10px;
+    }
+
+    .cap-gov h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .cap-gov p {
+      font-size: 15px;
+      color: var(--cap-ink2);
+      margin: 0;
+    }
+
+    .cap-cta {
+      padding: 46px 32px;
+      background: var(--cap-indigo) !important;
+      color: #fff;
+      text-align: center;
+      box-shadow: 8px 8px 0 var(--cap-ink);
+    }
+
+    .cap-cta h2 {
+      font-size: clamp(28px, 4vw, 48px);
+      color: #fff;
+      margin: 0;
+    }
+
+    .cap-cta p {
+      max-width: 640px;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 17px;
+    }
+
+    /* ---------- Footer ---------- */
+    .cap-footer {
+      background: var(--cap-ink);
+      color: #fff;
+      padding: 34px 0;
+      border-top: var(--cap-bw) solid var(--cap-ink);
+    }
+
+    .cap-footer small {
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    /* ---------- Go To Top Button ---------- */
+    .cap-top-btn {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 999;
+      width: 48px;
+      height: 48px;
+      border: var(--cap-bw) solid var(--cap-ink);
+      border-radius: 50%;
+      background: var(--cap-lime);
+      color: var(--cap-ink);
+      font-size: 18px;
+      display: grid;
+      place-items: center;
+      box-shadow: 4px 4px 0 var(--cap-ink);
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(12px);
+      transition: opacity 0.2s, visibility 0.2s, transform 0.2s, box-shadow 0.15s;
+    }
+
+    .cap-top-btn.show {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .cap-top-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 5px 5px 0 var(--cap-ink);
+    }
+
+    /* =========================================================
+   Responsive Breakpoints (Including Displays Under 350px)
+   ========================================================= */
+
+    @media (max-width: 991.98px) {
+      .cap-sec {
+        padding: 72px 0;
+      }
+
+      .cap-bento {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .cap-b-purpose,
+      .cap-b-scope,
+      .cap-b-norm {
+        grid-column: span 2;
+      }
+
+      .cap-b-owner,
+      .cap-b-valid {
+        grid-column: span 1;
+      }
+
+      .cap-b-cbc {
+        grid-column: span 2;
+      }
+
+      .cap-levels,
+      .cap-sum {
+        grid-template-columns: 1fr;
+      }
+
+      .cap-flow,
+      .cap-steps,
+      .cap-stairs {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .cap-stair {
+        min-height: 0;
+      }
+
+      .cap-hero__art {
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        padding-top: 12px;
+      }
+
+      .cap-seal {
+        position: relative;
+        right: auto;
+        top: auto;
+        width: min(260px, 68vw);
+      }
+
+      .cap-stickers {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        width: 100%;
+      }
+
+      .cap-sticker {
+        position: relative;
+        left: auto;
+        right: auto;
+        top: auto;
+        width: 100%;
+        transform: none;
+      }
+
+      .cap-crit__row {
+        grid-template-columns: 64px 1fr;
+      }
+
+      .cap-crit__items {
+        grid-column: 1 / -1;
+      }
+
+      .cap-pi .cap-check {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 575.98px) {
+      .cap-sec {
+        padding: 58px 0;
+      }
+
+      .cap-bento {
+        grid-template-columns: 1fr;
+      }
+
+      .cap-bento>* {
+        grid-column: span 1 !important;
+        padding: 20px;
+      }
+
+      .cap-flow,
+      .cap-steps,
+      .cap-stairs,
+      .cap-stickers {
+        grid-template-columns: 1fr;
+      }
+
+      .cap-wbar {
+        grid-template-columns: 1fr 48px;
+        gap: 6px 10px;
+      }
+
+      .cap-wbar__track {
+        grid-column: 1 / -1;
+        grid-row: 2;
+      }
+
+      .cap-sum__card {
+        grid-template-columns: repeat(3, 1fr);
+        padding: 20px;
+      }
+
+      .cap-sum__card h4 {
+        grid-column: 1 / -1;
+      }
+
+      .cap-life::before,
+      .cap-life::after {
+        left: 21px;
+      }
+
+      .cap-lstep {
+        padding-left: 60px;
+      }
+
+      .cap-life__dot {
+        width: 46px;
+        height: 46px;
+        font-size: 17px;
+        border-radius: 13px;
+      }
+
+      .cap-ticket__l {
+        width: 62px;
+        font-size: 36px;
+      }
+
+      .cap-weights {
+        padding: 20px;
+      }
+
+      .cap-cta {
+        padding: 36px 20px;
+      }
+    }
+
+    /* Explicit Sub-350px Viewport Support (e.g., 280px - 349px) */
+    @media (max-width: 359.98px) {
+      :root {
+        --cap-bw: 2.5px;
+        --cap-sh: 3px 3px 0 var(--cap-ink);
+        --cap-sh-sm: 2px 2px 0 var(--cap-ink);
+        --cap-r: 14px;
+        --cap-nav-h: 64px;
+      }
+
+      body.cap-page {
+        font-size: 14.5px;
+        line-height: 1.5;
+      }
+
+      .cap-header__in {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+        gap: 6px;
+      }
+
+      .cap-brand {
+        gap: 8px;
+      }
+
+      .cap-brand__badge {
+        width: 34px;
+        height: 34px;
+        font-size: 12.5px;
+        border-radius: 10px;
+      }
+
+      .cap-brand__text strong {
+        font-size: 14px;
+      }
+
+      .cap-brand__text small {
+        font-size: 10px;
+      }
+
+      .cap-burger {
+        width: 38px;
+        height: 38px;
+        font-size: 16px;
+        border-radius: 10px;
+      }
+
+      .cap-sec {
+        padding: 44px 0;
+      }
+
+      .container-xxl {
+        padding-left: 12px;
+        padding-right: 12px;
+      }
+
+      .cap-hero {
+        padding-top: 44px;
+      }
+
+      .cap-hero h1 {
+        font-size: clamp(26px, 8.8vw, 34px);
+        line-height: 1.04;
+        margin: 16px 0 14px;
+      }
+
+      .cap-hero h1 .cap-hl {
+        transform: none;
+        border-radius: 10px;
+        box-shadow: 3px 3px 0 var(--cap-ink);
+        padding: 0 6px;
+      }
+
+      .cap-hero__lede {
+        font-size: 14.5px;
+      }
+
+      .cap-hero__btns {
+        gap: 8px;
+      }
+
+      .cap-btn {
+        padding: 10px 14px;
+        font-size: 13.5px;
+        border-radius: 10px;
+        width: 100%;
+        justify-content: center;
+      }
+
+      .cap-remote__head .cap-btn {
+        width: auto;
+      }
+
+      .cap-seal {
+        width: 185px;
+      }
+
+      .cap-seal__core b {
+        font-size: 26px;
+      }
+
+      .cap-seal__core span {
+        font-size: 8.5px;
+      }
+
+      .cap-marquee__track span {
+        font-size: 14px;
+        padding: 0 14px;
+        gap: 14px;
+      }
+
+      .cap-num {
+        font-size: 12.5px;
+        gap: 8px;
+      }
+
+      .cap-num b {
+        width: 34px;
+        height: 34px;
+        font-size: 14px;
+        border-radius: 10px;
+      }
+
+      .cap-title {
+        font-size: clamp(24px, 8vw, 30px);
+        margin: 12px 0;
+      }
+
+      .cap-pill {
+        font-size: 11.5px;
+        padding: 4px 10px;
+      }
+
+      .cap-bento>*,
+      .cap-level,
+      .cap-role,
+      .cap-weights,
+      .cap-attrs,
+      .cap-defs,
+      .cap-evid,
+      .cap-bigstat,
+      .cap-dpanel__head,
+      .cap-pi,
+      .cap-mix,
+      .cap-pass,
+      .cap-steps li,
+      .cap-info,
+      .cap-rcard,
+      .cap-life__card,
+      .cap-card,
+      .cap-pcard,
+      .cap-commit,
+      .cap-gov {
+        padding: 15px !important;
+      }
+
+      .cap-level__n {
+        font-size: 96px;
+        top: -12px;
+      }
+
+      .cap-level h3,
+      .cap-card h3,
+      .cap-life__card h3 {
+        font-size: 20px;
+      }
+
+      .cap-b-valid .cap-big,
+      .cap-bigstat b {
+        font-size: 42px;
+      }
+
+      .cap-toggle {
+        width: 100%;
+      }
+
+      .cap-toggle button {
+        flex: 1 1 auto;
+        padding: 8px 10px;
+        font-size: 12.5px;
+      }
+
+      .cap-donut {
+        max-width: 200px;
+      }
+
+      .cap-donut__c b {
+        font-size: 30px;
+      }
+
+      .cap-ticket {
+        flex-direction: column;
+      }
+
+      .cap-ticket__l {
+        width: 100%;
+        height: 46px;
+        font-size: 26px;
+        border-right: 0;
+        border-bottom: var(--cap-bw) dashed var(--cap-ink);
+      }
+
+      .cap-ticket__r {
+        padding: 14px;
+      }
+
+      .cap-dpick {
+        gap: 7px;
+      }
+
+      .cap-dpick button {
+        width: 100%;
+        justify-content: flex-start;
+        padding: 8px 12px;
+        font-size: 13px;
+        border-radius: 10px;
+      }
+
+      .cap-crit__row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 14px !important;
+      }
+
+      .cap-crit__code {
+        width: fit-content;
+        padding: 4px 10px;
+        font-size: 14px;
+      }
+
+      .cap-sum__card {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 8px;
+        padding: 14px !important;
+      }
+
+      .cap-sum__card b {
+        font-size: 26px;
+      }
+
+      .cap-sum__card span {
+        font-size: 10px;
+      }
+
+      .cap-table th,
+      .cap-table td,
+      .cap-spec th,
+      .cap-spec td {
+        padding: 10px 10px;
+        font-size: 13px;
+      }
+
+      .cap-stack {
+        height: 36px;
+        font-size: 11.5px;
+      }
+
+      .cap-pass__row b {
+        font-size: 34px;
+      }
+
+      .cap-pass__row span {
+        font-size: 14.5px;
+      }
+
+      .cap-life::before,
+      .cap-life::after {
+        left: 16px;
+      }
+
+      .cap-lstep {
+        padding-left: 46px;
+      }
+
+      .cap-life__dot {
+        width: 36px;
+        height: 36px;
+        font-size: 14px;
+        border-radius: 10px;
+      }
+
+      .cap-check li {
+        padding-left: 28px;
+        font-size: 13.5px;
+      }
+
+      .cap-check li::before {
+        width: 20px;
+        height: 20px;
+        font-size: 11px;
+        border-radius: 6px;
+      }
+
+      .cap-cta {
+        padding: 26px 14px !important;
+        box-shadow: 4px 4px 0 var(--cap-ink);
+      }
+
+      .cap-top-btn {
+        width: 40px;
+        height: 40px;
+        right: 12px;
+        bottom: 14px;
+        font-size: 15px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .cap-seal__rot,
+      .cap-marquee__track {
+        animation: none;
+      }
+
+      .cap-lift,
+      .cap-btn,
+      .cap-top-btn {
+        transition: none;
+      }
+    }
+
+
+
+
+    /* CTA Section start */
+    .ccs-sec {
+      padding: 110px 0;
+      position: relative;
+      scroll-margin-top: calc(85px + 84px)
+    }
+
+    .ccs-box {
+      background: #fff;
+      border: 3px solid #1f2937;
+      border-radius: 20px;
+      box-shadow: 6px 6px 0 #1f2937
+    }
+
+    .ccs-cta {
+      padding: 56px;
+      background: var(--cap-indigo) !important;
+      color: #fff;
+      text-align: center;
+      position: relative;
+      overflow: hidden
+    }
+
+    .ccs-cta h2 {
+      font-size: clamp(32px, 4.4vw, 56px);
+      color: #fff;
+      margin-bottom: 14px
+    }
+
+    .ccs-cta p {
+      font-size: 19px;
+      max-width: 700px;
+      margin: 0 auto 28px;
+      color: rgba(255, 255, 255, .9)
+    }
+
+    .ccs-cta__btns {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap
+    }
+
+    .ccs-cta__shape {
+      position: absolute;
+      border: 3px solid #1f2937;
+      border-radius: 24px;
+      opacity: .95
+    }
+
+    .ccs-cta__shape--1 {
+      width: 120px;
+      height: 120px;
+      background: #eaf1f9;
+      left: -30px;
+      top: -30px;
+      transform: rotate(18deg);
+      z-index: 0;
+    }
+
+    .ccs-cta__shape--2 {
+      width: 90px;
+      height: 90px;
+      background: var(--cap-sun);
+      right: 40px;
+      bottom: -34px;
+      border-radius: 50%
+    }
+
+    .ccs-cta__shape--3 {
+      width: 60px;
+      height: 60px;
+      background: var(--cap-pink);
+      right: -14px;
+      top: 40px;
+      transform: rotate(-12deg)
+    }
+
+    .ccs-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 24px;
+      border: var(--cap-bw) solid var(--cap-ink);
+      border-radius: 14px;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      background: var(--cap-c, var(--cap-lime));
+      color: var(--cap-ink) !important;
+      box-shadow: var(--cap-sh-sm);
+      transition: transform .15s, box-shadow .15s;
+      cursor: pointer
+    }
+
+
+    /* CTA Section END */
+
+
+    /* Code of Conduct start */
+    .ccs-code {
+      background: var(--ccs-pink);
+      border-top: var(--ccs-bw) solid var(--ccs-ink);
+      overflow: hidden
+    }
+
+    .ccs-code .ccs-title mark {
+      --ccs-c: #fff
+    }
+
+    .ccs-code .ccs-lede {
+      color: var(--ccs-ink)
+    }
+
+    .ccs-deck {
+      max-width: 420px;
+      margin: 0 auto
+    }
+
+    .ccs-deck .swiper {
+      overflow: visible;
+      padding: 10px
+    }
+
+    .ccs-pcard {
+      padding: 34px 30px;
+      min-height: 330px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      background: var(--ccs-c) !important
+    }
+
+    .ccs-pcard__n {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 64px;
+      line-height: .9
+    }
+
+    .ccs-pcard h3 {
+      font-size: 28px
+    }
+
+    .ccs-pcard p {
+      font-size: 17px;
+      font-weight: 500
+    }
+
+    .ccs-deck__hint {
+      text-align: center;
+      margin-top: 22px;
+      font-weight: 700;
+      font-size: 14px
+    }
+
+    .ccs-commit {
+      padding: 30px;
+      height: 100%
+    }
+
+    .ccs-commit h3 {
+      font-size: 24px;
+      margin-bottom: 16px
+    }
+
+
+
+
+
+
+    .ccs-swiper--deck {
+      width: 100%;
+      overflow: visible;
+    }
+
+    .ccs-swiper--deck .swiper-slide {
+      height: auto;
+    }
+
+    .ccs-pcard {
+      min-height: 320px;
+      padding: 35px;
+      border-radius: 20px;
+    }
+
+    /* Code of Conduct end */
+
+
+    /* =========================================================
+       AIFAP brand refinement layer
+       Corporate, confident and accessible; layout and behaviour
+       are intentionally preserved.
+       ========================================================= */
+    .cap-page {
+      --cap-bw: 1px;
+      --cap-sh: 0 8px 28px rgba(10, 49, 97, 0.09);
+      --cap-sh-sm: 0 4px 14px rgba(10, 49, 97, 0.10);
+    }
+    .cap-page body,
+    body.cap-page { background: #f8f9fa; color: #1f2937; }
+    .cap-box,
+    .ccs-box {
+      border: 1px solid #e5e7eb !important;
+      border-radius: 16px !important;
+      box-shadow: 0 8px 28px rgba(10, 49, 97, 0.08) !important;
+    }
+    .cap-lift:hover {
+      box-shadow: 0 14px 34px rgba(10, 49, 97, 0.13) !important;
+    }
+    .cap-pill { border: 1px solid rgba(10, 49, 97, 0.16); }
+    .cap-btn {
+      background: var(--cap-c, #0A3161);
+      color: #ffffff !important;
+      border: 1px solid #0A3161;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(10, 49, 97, 0.16);
+    }
+    .cap-btn:hover {
+      box-shadow: 0 7px 18px rgba(10, 49, 97, 0.20);
+      transform: translateY(-2px);
+    }
+    .cap-btn--white { background: #ffffff; color: #0A3161 !important; border-color: #0A3161; }
+    .cap-header {
+      background: #ffffff;
+      border-bottom: 1px solid #e5e7eb;
+      box-shadow: 0 3px 14px rgba(10, 49, 97, 0.045);
+    }
+    .cap-menu .nav-link { border: 1px solid transparent; }
+    .cap-menu .nav-link:hover,
+    .cap-menu .nav-link.active {
+      color: #0A3161 !important;
+      background: #eaf1f9;
+      border-color: #d5e2f1;
+      box-shadow: none;
+    }
+    .cap-brand__badge {
+      background: #0A3161;
+      color: #ffffff;
+      border: 0;
+      box-shadow: none;
+    }
+    .cap-burger { background: #eaf1f9; color: #0A3161; border: 1px solid #d5e2f1; box-shadow: none; }
+    .cap-hero {
+      background: linear-gradient(125deg, #08284e 0%, #0A3161 58%, #134e96 100%);
+      border-bottom: 0;
+    }
+    .cap-hero h1 .cap-hl {
+      background: #ffffff;
+      color: #0A3161;
+      border: 0;
+      border-radius: 8px;
+      box-shadow: none;
+      transform: none;
+    }
+    .cap-hero__meta { color: #f7cbd7; }
+    .cap-progress { height: 3px; }
+    .cap-title mark { background: #eaf1f9; color: #0A3161; border-radius: 5px; }
+    .cap-num b { border: 1px solid #d5e2f1; border-radius: 10px; box-shadow: none; }
+    .cap-check li::before { border: 1px solid #d5e2f1; border-radius: 7px; }
+    .cap-offcanvas { background: #ffffff; border-left: 1px solid #e5e7eb; }
+    .cap-offcanvas__head { border-bottom: 1px solid #e5e7eb; }
+    .cap-drawer-links a { border: 1px solid #e5e7eb; box-shadow: none; border-radius: 10px; }
+    .cap-drawer-links a:hover,
+    .cap-drawer-links a.active { background: #eaf1f9; transform: none; }
+    .cap-rail a { border: 1px solid #d5e2f1; }
+    .cap-rail a.cap-on { box-shadow: 0 4px 12px rgba(10, 49, 97, 0.12); }
+    .ccs-cta {
+      background: linear-gradient(125deg, #08284e, #0A3161) !important;
+      border: 0 !important;
+      border-radius: 18px !important;
+      box-shadow: 0 14px 36px rgba(10, 49, 97, 0.16) !important;
+    }
+    .ccs-cta__shape { border: 1px solid rgba(255,255,255,.28); opacity: .45; }
+    .cap-page table th { background: #0A3161; color: #ffffff; }
+    .cap-page table td { border-color: #e5e7eb; }
+    .cap-page :focus-visible { outline: 3px solid rgba(179, 25, 66, .45); outline-offset: 3px; }
+
+  </style>
+</head>
+
+<body class="cap-page" data-bs-spy="scroll" data-bs-target="#cap-nav-links" data-bs-offset="110" tabindex="0">
+
+  <!-- ==================== STICKY SECTION NAVBAR ==================== -->
+  <header class="cap-header sticky-top">
+    <nav class="navbar navbar-expand-xl cap-navbar" aria-label="CAP Scheme sections">
+      <div class="container container-xxl cap-header__in">
+        <a class="cap-brand" href="#top" aria-label="CAP Scheme Home">
+          <span class="cap-brand__badge">CAP</span>
+          <span class="cap-brand__text">
+            <strong>CAP Scheme</strong>
+            <small>ISO/IEC 17024:2026</small>
+          </span>
+        </a>
+
+        <!-- Desktop Section Quick-Travel Links -->
+        <div class="collapse navbar-collapse justify-content-center" id="capDesktopNav">
+          <ul class="navbar-nav cap-menu" id="cap-nav-links">
+            <li class="nav-item"><a class="nav-link" href="#sec-overview">Overview</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sec-jta">JTA</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sec-framework">Framework</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sec-prerequisites">Prerequisites</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sec-criteria">Criteria</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sec-exam">Exam</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sec-certification">Certification</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sec-marks">Marks</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sec-code">Code</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sec-governance">Governance</a></li>
+          </ul>
+        </div>
+
+        <div class="cap-header__actions">
+          <a href="#sec-prerequisites" class="cap-btn cap-btn--sm d-none d-sm-inline-flex">
+            <span>Check Eligibility</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+          <button class="cap-burger d-xl-none" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#capMobileDrawer" aria-controls="capMobileDrawer" aria-label="Open section navigation">
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <div class="cap-progress" id="capProgress" aria-hidden="true"></div>
+  </header>
+
+  <!-- Mobile & Compact-Screen Offcanvas Navigation Drawer (Bootstrap 5.3.9) -->
+  <div class="offcanvas offcanvas-end cap-offcanvas" tabindex="-1" id="capMobileDrawer"
+    aria-labelledby="capMobileDrawerLabel">
+    <div class="offcanvas-header cap-offcanvas__head">
+      <div class="d-flex align-items-center gap-2">
+        <span class="cap-brand__badge">CAP</span>
+        <div>
+          <h2 class="offcanvas-title fs-6 fw-bold mb-0" id="capMobileDrawerLabel">Scheme Sections</h2>
+          <small class="text-muted">Quick travel</small>
+        </div>
+      </div>
+      <button type="button" class="cap-close-btn" data-bs-dismiss="offcanvas" aria-label="Close navigation">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="offcanvas-body cap-offcanvas__body">
+      <nav class="cap-drawer-links" aria-label="Mobile section quick travel">
+        <a href="#sec-overview" data-bs-dismiss="offcanvas"><span class="cap-dnum">01</span>Scheme Overview</a>
+        <a href="#sec-jta" data-bs-dismiss="offcanvas"><span class="cap-dnum">02</span>Job &amp; Task Analysis</a>
+        <a href="#sec-framework" data-bs-dismiss="offcanvas"><span class="cap-dnum">03</span>Competence Framework</a>
+        <a href="#sec-prerequisites" data-bs-dismiss="offcanvas"><span class="cap-dnum">04</span>Prerequisites</a>
+        <a href="#sec-criteria" data-bs-dismiss="offcanvas"><span class="cap-dnum">05</span>Assessment Criteria</a>
+        <a href="#sec-exam" data-bs-dismiss="offcanvas"><span class="cap-dnum">06</span>Exam Specification</a>
+        <a href="#sec-certification" data-bs-dismiss="offcanvas"><span class="cap-dnum">07</span>Certification &amp;
+          CPD</a>
+        <a href="#sec-marks" data-bs-dismiss="offcanvas"><span class="cap-dnum">08</span>Suspension &amp; Marks</a>
+        <a href="#sec-code" data-bs-dismiss="offcanvas"><span class="cap-dnum">09</span>Code of Conduct</a>
+        <a href="#sec-governance" data-bs-dismiss="offcanvas"><span class="cap-dnum">10</span>Scheme Governance</a>
+      </nav>
+      <div class="mt-3 pt-3 border-top border-2 border-dark">
+        <a href="#sec-criteria" class="cap-btn w-100 justify-content-center" data-bs-dismiss="offcanvas">
+          Explore 24 Criteria <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Desktop Wide-Screen Floating Side Rail -->
+  <nav class="cap-rail" id="capRail" aria-label="Section rail navigation">
+    <a href="#sec-overview" style="--cap-c:var(--cap-lime)">01<span>Overview</span></a>
+    <a href="#sec-jta" style="--cap-c:var(--cap-aqua)">02<span>JTA</span></a>
+    <a href="#sec-framework" style="--cap-c:var(--cap-sun)">03<span>Framework</span></a>
+    <a href="#sec-prerequisites" style="--cap-c:var(--cap-lime)">04<span>Prerequisites</span></a>
+    <a href="#sec-criteria" style="--cap-c:var(--cap-mint)">05<span>Criteria</span></a>
+    <a href="#sec-exam" style="--cap-c:var(--cap-pink)">06<span>Exam</span></a>
+    <a href="#sec-certification" style="--cap-c:var(--cap-aqua)">07<span>Certification</span></a>
+    <a href="#sec-marks" style="--cap-c:var(--cap-orange)">08<span>Marks</span></a>
+    <a href="#sec-code" style="--cap-c:var(--cap-sun)">09<span>Code</span></a>
+    <a href="#sec-governance" style="--cap-c:var(--cap-mint)">10<span>Governance</span></a>
+  </nav>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <header class="cap-hero" id="top">
+    <div class="container container-xxl">
+      <div class="row align-items-center g-4 g-lg-5">
+        <div class="col-lg-7">
+          <div class="cap-hero__ref cap-hin">
+            <span class="cap-pill" style="--cap-c:var(--cap-lime)">AIFAP/ISO/IEC 17024:2026/CAP</span>
+            <span class="cap-pill" style="--cap-c:var(--cap-sun)">Certification Scheme</span>
+          </div>
+
+          <h1 class="cap-hin">
+            Certified <span class="cap-hl">Accounting</span> Professional
+          </h1>
+
+          <p class="cap-hero__lede cap-hin">
+            The Certified Accounting Professional (CAP) is a competency-based personnel certification. It certifies what
+            a candidate can do in professional accounting roles, assessed against defined criteria, independent of any
+            course of study.
+          </p>
+
+          <p class="cap-hero__meta cap-hin">
+            <i class="fa-solid fa-building-columns me-2" aria-hidden="true"></i>
+            American Institute of Finance &amp; Accounting Professional (AIFAP), USA
+          </p>
+
+          <div class="cap-hero__btns cap-hin">
+            <a href="#sec-overview" class="cap-btn" style="--cap-c:var(--cap-lime)">
+              Read the Scheme <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+            </a>
+            <a href="#sec-criteria" class="cap-btn" style="--cap-c:var(--cap-sun)">
+              Explore Criteria <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+            </a>
+            <a href="#sec-prerequisites" class="cap-btn cap-btn--white">
+              Check Routes
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="cap-hero__art">
+            <div class="cap-seal" aria-hidden="true">
+              <svg viewBox="0 0 220 220">
+                <defs>
+                  <path id="capSealPath" d="M 110, 110 m -84, 0 a 84,84 0 1,1 168,0 a 84,84 0 1,1 -168,0"></path>
+                </defs>
+                <g class="cap-seal__rot">
+                  <circle cx="110" cy="110" r="102" fill="#0A3161" stroke="#1f2937" stroke-width="3"></circle>
+                  <circle cx="110" cy="110" r="68" fill="none" stroke="#eaf1f9" stroke-width="2" stroke-dasharray="6 6">
+                  </circle>
+                  <text fill="#f8f9fa" font-family="Outfit, sans-serif" font-weight="700" font-size="11.5"
+                    letter-spacing="2.4">
+                    <textPath href="#capSealPath">ISO/IEC 17024:2026 • COMPETENCY CERTIFIED • AIFAP USA •</textPath>
+                  </text>
+                </g>
+              </svg>
+              <div class="cap-seal__core">
+                <div>
+                  <b>CAP</b>
+                  <span>2 Levels · 6 Domains</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="cap-stickers">
+              <article class="cap-box cap-lift cap-sticker cap-sticker--1">
+                <small>Level 1</small>
+                <h3>CAP – Advanced</h3>
+                <p>Senior Accountant, Supervisor or Assistant Controller · Applies + Core Leads</p>
+              </article>
+
+              <article class="cap-box cap-lift cap-sticker cap-sticker--2">
+                <small>Level 2 · Post-Nominal CAP</small>
+                <h3>CAP – Professional</h3>
+                <p>Accounting Manager, Financial Controller or Head of Accounting · Leads</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scrolling Marquee Ticker -->
+    <div class="cap-marquee" aria-hidden="true">
+      <div class="cap-marquee__track">
+        <span>D1 · Assurance &amp; Governance</span>
+        <span>D2 · Statutory Reporting</span>
+        <span>D3 · Stewardship &amp; Ethics</span>
+        <span>D4 · Enterprise Performance</span>
+        <span>D5 · Tax &amp; Treasury</span>
+        <span>D6 · Smart Finance &amp; Strategy</span>
+
+        <span>D1 · Assurance &amp; Governance</span>
+        <span>D2 · Statutory Reporting</span>
+        <span>D3 · Stewardship &amp; Ethics</span>
+        <span>D4 · Enterprise Performance</span>
+        <span>D5 · Tax &amp; Treasury</span>
+        <span>D6 · Smart Finance &amp; Strategy</span>
+
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ==================== 1. SCHEME OVERVIEW ==================== -->
+    <section class="cap-sec" id="sec-overview">
+      <div class="container container-xxl">
+        <div class="cap-num cap-rv" style="--cap-c:var(--cap-lime)"><b>01</b>Scheme Overview</div>
+        <h2 class="cap-title cap-rv">Independent assurance of <mark style="--cap-c:var(--cap-lime)">accounting</mark>
+          competence</h2>
+        <p class="cap-lede cap-rv">
+          This scheme sets out the competence requirements, prerequisites, assessment criteria and certification rules
+          for the CAP credential. It is designed to meet ISO/IEC 17024:2026, Conformity assessment — General
+          requirements for bodies operating certification of persons.
+        </p>
+
+        <!-- Bento Grid -->
+        <div class="cap-bento mt-4 mt-md-5 cap-rvg">
+          <div class="cap-box cap-lift cap-b-purpose">
+            <span class="cap-ic"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></span>
+            <h3>Purpose</h3>
+            <p>
+              To provide independent, evidence-based assurance to employers, audit committees, regulators and the public
+              that a certified person has the competence to perform professional accounting work: recording, reporting,
+              controlling, analyzing and advising on the financial affairs of an organization.
+            </p>
+          </div>
+
+          <div class="cap-box cap-lift cap-b-scope">
+            <span class="cap-ic"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+            <h3>Scope of certification</h3>
+            <p>
+              Persons who work, or are preparing to work, in professional accounting roles in any sector or
+              jurisdiction, including listed, private, family-owned, public sector and not-for-profit entities, and
+              accounting practices serving them.
+            </p>
+          </div>
+
+          <div class="cap-box cap-lift cap-b-owner">
+            <span class="cap-ic"><i class="fa-solid fa-landmark" aria-hidden="true"></i></span>
+            <h3>Scheme owner &amp; body</h3>
+            <p>American Institute of Finance &amp; Accounting Professional (AIFAP), USA.</p>
+          </div>
+
+          <div class="cap-box cap-lift cap-b-valid">
+            <span class="cap-big" style="font-size: 86px;"><span data-cap-count="3">3</span><small>yrs</small></span>
+            <h3 class="mt-2">Validity</h3>
+            <p>Certification is valid for three years and is maintained through annual surveillance and recertification
+              (Section 7).</p>
+          </div>
+
+          <div class="cap-box cap-lift cap-b-cbc">
+            <span class="cap-ic"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span>
+            <h3>Competence-based, not course-based</h3>
+            <ul class="cap-check mt-2">
+              <li>Awarded on demonstrated competence only; AIFAP requires no course of study and training confers no
+                assessment advantage.</li>
+              <li>Published scheme &amp; reference sources are guidance only, not a syllabus.</li>
+              <li>Preparation activities are separated from assessment; trainers never write exam items, set standards
+                or decide certification.</li>
+            </ul>
+          </div>
+
+          <div class="cap-box cap-b-norm">
+            <div class="row g-3 align-items-center">
+              <div class="col-lg-6">
+                <h3>Normative basis</h3>
+                <p class="mt-2">
+                  ISO/IEC 17024:2026 (Edition 3, published March 2026) governs the certification process, replacing the
+                  2012 edition and absorbing vocabulary from ISO/IEC TS 17027. Competence content draws on
+                  internationally recognized standards and is mapped to IES 2, 3 and 4 for global recognition by
+                  professional accountancy bodies and regulators.
+                </p>
+              </div>
+              <div class="col-lg-6">
+                <div class="cap-chips">
+                  <span style="--cap-c:var(--cap-sun)">ISO/IEC 17024:2026 (Ed. 3)</span>
+                  <span style="--cap-c:var(--cap-aqua)">IFRS Accounting Standards</span>
+                  <span style="--cap-c:var(--cap-lime)">US GAAP</span>
+                  <span style="--cap-c:var(--cap-pink)">IESBA Code</span>
+                  <span style="--cap-c:var(--cap-mint)">ISA &amp; PCAOB</span>
+                  <span style="--cap-c:#fff">COSO IC &amp; ERM</span>
+                  <span style="--cap-c:var(--cap-orange)">ISO 31000</span>
+                  <span style="--cap-c:var(--cap-sun)">OECD TP &amp; Pillar Two</span>
+                  <span style="--cap-c:var(--cap-aqua)">IVSC Standards</span>
+                  <span style="--cap-c:var(--cap-lime)">ISSB Standards</span>
+                  <span style="--cap-c:var(--cap-pink)">IES 2, 3 &amp; 4</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certification Levels Tabulation + Cards -->
+        <div class="mt-5 cap-rv">
+          <div class="d-flex justify-content-between align-items-end flex-wrap gap-2 mb-3">
+            <h3 class="fs-2 mb-0">Certification levels</h3>
+            <span class="cap-pill" style="--cap-c:var(--cap-sun)">2 progressive tiers</span>
+          </div>
+
+          <div class="cap-levels">
+            <article class="cap-box cap-lift cap-level" style="background:var(--cap-aqua)">
+              <span class="cap-level__n" aria-hidden="true">1</span>
+              <span class="cap-pill">Level 1</span>
+              <h3>CAP – Advanced</h3>
+              <p>
+                <strong>Role certified:</strong> Senior Accountant, Accounting Supervisor or Assistant Controller who
+                prepares, reviews and controls financial information.
+              </p>
+              <span class="cap-pill">Level 2 – Applies, with Level 3 in core reporting &amp; control tasks</span>
+            </article>
+
+            <article class="cap-box cap-lift cap-level" style="background:var(--cap-lime)">
+              <span class="cap-level__n" aria-hidden="true">2</span>
+              <span class="cap-pill">Level 2 · Post-nominal CAP</span>
+              <h3>CAP – Professional</h3>
+              <p>
+                <strong>Role certified:</strong> Accounting Manager, Financial Controller or Head of Accounting
+                accountable for reporting, control and financial decision support.
+              </p>
+              <span class="cap-pill">Level 3 – Leads</span>
+            </article>
+          </div>
+
+          <div class="cap-box cap-table-box mt-4">
+            <div class="table-responsive">
+              <table class="table cap-table mb-0">
+                <thead>
+                  <tr>
+                    <th scope="col">Level</th>
+                    <th scope="col">Designation</th>
+                    <th scope="col">Role certified</th>
+                    <th scope="col">Proficiency certified</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="cap-pill" style="--cap-c:var(--cap-aqua)">1</span></td>
+                    <td><strong>CAP – Advanced</strong></td>
+                    <td>Senior Accountant, Accounting Supervisor or Assistant Controller who prepares, reviews and
+                      controls financial information</td>
+                    <td>Level 2 – Applies, with Level 3 in core reporting and control tasks</td>
+                  </tr>
+                  <tr>
+                    <td><span class="cap-pill" style="--cap-c:var(--cap-lime)">2</span></td>
+                    <td><strong>CAP – Professional (post-nominal CAP)</strong></td>
+                    <td>Accounting Manager, Financial Controller or Head of Accounting accountable for reporting,
+                      control and financial decision support</td>
+                    <td>Level 3 – Leads</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. JOB AND TASK ANALYSIS ==================== -->
+    <section class="cap-sec cap-jta" id="sec-jta">
+      <div class="container container-xxl">
+        <div class="cap-num cap-rv" style="--cap-c:var(--cap-aqua)"><b>02</b>Job and Task Analysis</div>
+        <h2 class="cap-title cap-rv">Built from the <mark style="--cap-c:var(--cap-aqua)">real accounting</mark> role
+        </h2>
+        <p class="cap-lede cap-rv">
+          The competence requirements come from a job and task analysis (JTA) of professional accounting roles, ensuring
+          assessment weights reflect real-world importance and frequency.
+        </p>
+
+        <!-- 4-Step JTA Flow -->
+        <div class="cap-flow cap-rvg">
+          <div class="cap-box cap-flow__step" style="--cap-c:var(--cap-sun)">
+            <span class="cap-flow__n">01</span>
+            <h4>Expert Panel</h4>
+            <p>Practicing accountants, financial controllers, auditors and educators from at least four regions draft
+              the initial task list.</p>
+          </div>
+          <div class="cap-box cap-flow__step" style="--cap-c:var(--cap-aqua)">
+            <span class="cap-flow__n">02</span>
+            <h4>Validation Survey</h4>
+            <p>Role holders rate every task for importance and frequency across sectors and jurisdictions.</p>
+          </div>
+          <div class="cap-box cap-flow__step" style="--cap-c:var(--cap-lime)">
+            <span class="cap-flow__n">03</span>
+            <h4>Domain Weighting</h4>
+            <p>The exam domain weights in Section 3 follow directly from the validated task ratings.</p>
+          </div>
+          <div class="cap-box cap-flow__step" style="--cap-c:var(--cap-pink)">
+            <span class="cap-flow__n">04</span>
+            <h4>5-Year Refresh</h4>
+            <p>Repeated at least every five years, or sooner if standards or automation materially change the role.</p>
+          </div>
+        </div>
+
+        <!-- Role Descriptions -->
+        <div class="row g-4 mb-5 cap-rvg">
+          <div class="col-md-6">
+            <div class="cap-box cap-role h-100" style="background:#edf4fb">
+              <span class="cap-pill mb-3" style="--cap-c:var(--cap-aqua)">Role description — Level 1</span>
+              <h3>CAP – Advanced</h3>
+              <p class="mt-2">
+                Prepares and reviews financial statements and management information, operates the controls over them,
+                computes tax and manages day-to-day cash and working capital, and supports budgeting, costing and
+                decision analysis under the direction of a controller.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="cap-box cap-role h-100" style="background:#f3f6fa">
+              <span class="cap-pill mb-3" style="--cap-c:var(--cap-lime)">Role description — Level 2</span>
+              <h3>CAP – Professional</h3>
+              <p class="mt-2">
+                Is accountable for the integrity of the organization's reporting, the effectiveness of its financial
+                controls and the quality of financial decision support. Resolves complex accounting judgments, prepares
+                group accounts, works with auditors and the audit committee, manages tax and treasury exposures, and
+                advises management on performance, investment and strategy.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Task Domains Tabulation -->
+        <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-3 cap-rv">
+          <div>
+            <h3 class="fs-2 mb-1">Task domains</h3>
+            <p class="text-muted mb-0">Filter by level focus or inspect all representative tasks across both tiers.</p>
+          </div>
+          <div class="cap-toggle" role="group" aria-label="Highlight task domain level">
+            <button type="button" class="cap-on" data-jta-filter="all">All Levels</button>
+            <button type="button" data-jta-filter="l1">Advanced (L-1)</button>
+            <button type="button" data-jta-filter="l2">Professional (L-2)</button>
+          </div>
+        </div>
+
+        <div class="cap-box cap-table-box cap-rv">
+          <div class="table-responsive">
+            <table class="table cap-table cap-jta-table mb-0" id="capJtaTable">
+              <thead>
+                <tr>
+                  <th scope="col">Domain</th>
+                  <th scope="col">Representative tasks</th>
+                  <th scope="col" class="col-l1">Advanced (Level-1)</th>
+                  <th scope="col" class="col-l2">Professional (Level-2)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="cap-dom-tag" style="--cap-c:#f8e3e9">D1</span> <strong>Assurance and
+                      Governance</strong></td>
+                  <td>Operate and test controls over financial reporting; support internal and external audit; manage
+                    financial and enterprise risk; prevent and detect fraud</td>
+                  <td class="col-l1"><span class="cap-pill" style="--cap-c:#eaf1f9">Applies</span></td>
+                  <td class="col-l2"><span class="cap-pill" style="--cap-c:var(--cap-lime)">Leads</span></td>
+                </tr>
+                <tr>
+                  <td><span class="cap-dom-tag" style="--cap-c:var(--cap-aqua)">D2</span> <strong>Statutory
+                      Reporting</strong></td>
+                  <td>Record transactions and prepare financial statements under IFRS and US GAAP; prepare group
+                    accounts; prepare disclosures and cash flow statements; interpret financial statements</td>
+                  <td class="col-l1"><span class="cap-pill" style="--cap-c:var(--cap-sun)">Applies, leads core
+                      reporting</span></td>
+                  <td class="col-l2"><span class="cap-pill" style="--cap-c:var(--cap-lime)">Leads</span></td>
+                </tr>
+                <tr>
+                  <td><span class="cap-dom-tag" style="--cap-c:var(--cap-coral);color:#fff">D3</span>
+                    <strong>Stewardship and Ethics</strong>
+                  </td>
+                  <td>Identify and resolve ethical threats; respond to non-compliance; exercise professional skepticism;
+                    support governance and whistleblowing arrangements</td>
+                  <td class="col-l1"><span class="cap-pill" style="--cap-c:var(--cap-mint)">Applies throughout</span>
+                  </td>
+                  <td class="col-l2"><span class="cap-pill" style="--cap-c:var(--cap-mint)">Applies throughout</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="cap-dom-tag" style="--cap-c:var(--cap-sun)">D4</span> <strong>Enterprise
+                      Performance</strong></td>
+                  <td>Run costing systems; prepare budgets and forecasts; analyze variances; provide relevant costs for
+                    decisions; measure divisional performance</td>
+                  <td class="col-l1"><span class="cap-pill" style="--cap-c:#eaf1f9">Applies</span></td>
+                  <td class="col-l2"><span class="cap-pill" style="--cap-c:var(--cap-lime)">Leads</span></td>
+                </tr>
+                <tr>
+                  <td><span class="cap-dom-tag" style="--cap-c:var(--cap-mint)">D5</span> <strong>Tax and
+                      Treasury</strong></td>
+                  <td>Compute current and deferred tax; manage international tax exposure; forecast cash and manage
+                    working capital; evaluate financing and hedge exposures</td>
+                  <td class="col-l1"><span class="cap-pill" style="--cap-c:#eaf1f9">Applies</span></td>
+                  <td class="col-l2"><span class="cap-pill" style="--cap-c:var(--cap-lime)">Leads</span></td>
+                </tr>
+                <tr>
+                  <td><span class="cap-dom-tag" style="--cap-c:var(--cap-lime)">D6</span> <strong>Smart Finance and
+                      Strategy</strong></td>
+                  <td>Govern accounting systems and data; apply analytics, automation and AI; appraise investments and
+                    value businesses; advise on strategy and capital allocation</td>
+                  <td class="col-l1"><span class="cap-pill" style="--cap-c:#fff">Supports</span></td>
+                  <td class="col-l2"><span class="cap-pill" style="--cap-c:var(--cap-lime)">Leads</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. COMPETENCE FRAMEWORK ==================== -->
+    <section class="cap-sec" id="sec-framework">
+      <div class="container container-xxl">
+        <div class="cap-num cap-rv" style="--cap-c:var(--cap-sun)"><b>03</b>Competence Framework</div>
+        <h2 class="cap-title cap-rv">The CAP <mark style="--cap-c:var(--cap-sun)">ASSETS</mark> model</h2>
+        <p class="cap-lede cap-rv">
+          Competence is defined, as in ISO/IEC 17024, as the demonstrated ability to apply knowledge and skills to
+          achieve intended results. The framework is the CAP ASSETS model: six domains — <strong>A</strong>ssurance and
+          Governance, <strong>S</strong>tatutory Reporting, <strong>S</strong>tewardship and Ethics,
+          <strong>E</strong>nterprise Performance, <strong>T</strong>ax and Treasury, and <strong>S</strong>mart Finance
+          and Strategy. Stewardship and Ethics is assessed as a domain in its own right and is also embedded in the
+          other five.
+        </p>
+
+        <!-- Proficiency Scale Stair-Steps -->
+        <h3 class="mt-5 mb-3 fs-2 cap-rv">Proficiency scale</h3>
+        <div class="cap-stairs cap-rv">
+          <div class="cap-box cap-stair" style="--cap-h:190px;background:#eaf1f9">
+            <b>1</b>
+            <h4>1 – Aware</h4>
+            <em>Knows</em>
+            <p>Recognize concepts, terms and the relevant standards</p>
+          </div>
+          <div class="cap-box cap-stair" style="--cap-h:235px;background:var(--cap-aqua)">
+            <b>2</b>
+            <h4>2 – Applies</h4>
+            <em>Performs</em>
+            <p>Carry out standard tasks and calculations correctly with limited supervision</p>
+            <span class="cap-pill">CAP – Advanced</span>
+          </div>
+          <div class="cap-box cap-stair" style="--cap-h:280px;background:var(--cap-lime)">
+            <b>3</b>
+            <h4>3 – Leads</h4>
+            <em>Owns</em>
+            <p>Design, run and improve processes; resolve non-routine problems and judgments; weigh trade-offs</p>
+            <span class="cap-pill">CAP – Professional</span>
+          </div>
+          <div class="cap-box cap-stair" style="--cap-h:325px;background:var(--cap-pink)">
+            <b>4</b>
+            <h4>4 – Shapes</h4>
+            <em>Directs</em>
+            <p>Set policy and direction, advise the board and be accountable for enterprise outcomes</p>
+            <span class="cap-pill">CCFO Career Pathway</span>
+          </div>
+        </div>
+        <p class="mt-3 text-muted fw-semibold cap-rv">
+          <i class="fa-solid fa-route me-1" aria-hidden="true"></i>
+          CAP certifies up to Level 3. Level 4 is certified by the <strong>CCFO</strong> credential, which forms the
+          next step in AIFAP's career pathway.
+        </p>
+
+        <!-- Interactive Domain Weights Panel + Donut Chart -->
+        <div class="cap-box cap-weights mt-5 cap-rv">
+          <div class="d-flex justify-content-between align-items-start flex-wrap gap-3 mb-4">
+            <div>
+              <h3 class="fs-2 mb-1">Domain weights</h3>
+              <p class="text-muted mb-0">Weights are the share of each exam's 100 scored items drawn from each domain.
+              </p>
+            </div>
+            <div class="cap-toggle" role="group" aria-label="Choose CAP exam level">
+              <button type="button" class="cap-on" data-cap-level="0">Advanced (L-1)</button>
+              <button type="button" data-cap-level="1">Professional (L-2)</button>
+            </div>
+          </div>
+
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-8">
+              <div class="cap-wbars" id="capWeightBars">
+                <div class="cap-wbar" data-cap-w="15,18" style="--cap-c:#f8e3e9">
+                  <span class="cap-wbar__lbl">D1 Assurance &amp; Governance</span>
+                  <div class="cap-wbar__track">
+                    <div class="cap-wbar__fill" style="width:60%"></div>
+                  </div>
+                  <span class="cap-wbar__v">15%</span>
+                </div>
+                <div class="cap-wbar" data-cap-w="25,22" style="--cap-c:var(--cap-aqua)">
+                  <span class="cap-wbar__lbl">D2 Statutory Reporting</span>
+                  <div class="cap-wbar__track">
+                    <div class="cap-wbar__fill" style="width:100%"></div>
+                  </div>
+                  <span class="cap-wbar__v">25%</span>
+                </div>
+                <div class="cap-wbar" data-cap-w="10,12" style="--cap-c:var(--cap-coral)">
+                  <span class="cap-wbar__lbl">D3 Stewardship &amp; Ethics</span>
+                  <div class="cap-wbar__track">
+                    <div class="cap-wbar__fill" style="width:40%"></div>
+                  </div>
+                  <span class="cap-wbar__v">10%</span>
+                </div>
+                <div class="cap-wbar" data-cap-w="20,15" style="--cap-c:var(--cap-sun)">
+                  <span class="cap-wbar__lbl">D4 Enterprise Performance</span>
+                  <div class="cap-wbar__track">
+                    <div class="cap-wbar__fill" style="width:80%"></div>
+                  </div>
+                  <span class="cap-wbar__v">20%</span>
+                </div>
+                <div class="cap-wbar" data-cap-w="18,15" style="--cap-c:var(--cap-mint)">
+                  <span class="cap-wbar__lbl">D5 Tax and Treasury</span>
+                  <div class="cap-wbar__track">
+                    <div class="cap-wbar__fill" style="width:72%"></div>
+                  </div>
+                  <span class="cap-wbar__v">18%</span>
+                </div>
+                <div class="cap-wbar" data-cap-w="12,18" style="--cap-c:var(--cap-lime)">
+                  <span class="cap-wbar__lbl">D6 Smart Finance &amp; Strategy</span>
+                  <div class="cap-wbar__track">
+                    <div class="cap-wbar__fill" style="width:48%"></div>
+                  </div>
+                  <span class="cap-wbar__v">12%</span>
+                </div>
+              </div>
+
+              <div class="cap-ethics-note mt-4">
+                <i class="fa-solid fa-scale-balanced me-2" aria-hidden="true"></i>
+                Beyond the D3 items, <strong>at least 10 items</strong> in each exam in other domains carry an embedded
+                ethical dimension.
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="cap-donut" aria-label="Exam weight distribution chart">
+                <svg viewBox="0 0 120 120" id="capDonutSvg">
+                  <circle cx="60" cy="60" r="46" stroke="#f8f9fa"></circle>
+                  <!-- 6 dynamic segments populated by JS -->
+                </svg>
+                <div class="cap-donut__c">
+                  <div>
+                    <b id="capDonutTotal">100%</b>
+                    <span id="capDonutLabel">Advanced (L-1)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Personal Attributes -->
+        <div class="cap-box cap-attrs cap-rv">
+          <div class="row g-3 align-items-center">
+            <div class="col-lg-5">
+              <span class="cap-pill mb-2">Underpinning Behavior</span>
+              <h3>Personal attributes</h3>
+              <p class="mb-0">
+                Assessed through scenario-based judgment items, the code of conduct and employer attestation of
+                experience.
+              </p>
+            </div>
+            <div class="col-lg-7">
+              <div class="cap-chips mt-0">
+                <span style="--cap-c:#fff">Integrity</span>
+                <span style="--cap-c:#fff">Objectivity</span>
+                <span style="--cap-c:#fff">Accuracy &amp; attention to detail</span>
+                <span style="--cap-c:#fff">Professional skepticism</span>
+                <span style="--cap-c:#fff">Sound judgment under uncertainty</span>
+                <span style="--cap-c:#fff">Courage to challenge</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. PREREQUISITES ==================== -->
+    <section class="cap-sec cap-prereq" id="sec-prerequisites">
+      <div class="container container-xxl">
+        <div class="cap-num cap-rv" style="--cap-c:#fff"><b>04</b>Prerequisites</div>
+        <h2 class="cap-title cap-rv">Experience first, <mark style="--cap-c:#fff">never training</mark></h2>
+        <p class="cap-lede cap-rv">
+          Prerequisites make sure only candidates with relevant professional experience reach the exam. They are based
+          on education and experience, never on attending any particular training.
+        </p>
+
+        <!-- Interactive Route Selection Filter -->
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 mt-4 cap-rv">
+          <span class="cap-pill" style="--cap-c:#fff">Select Level Routes</span>
+          <div class="cap-toggle" role="group" aria-label="Filter prerequisite routes by level">
+            <button type="button" class="cap-on" data-prereq-filter="all">All Routes</button>
+            <button type="button" data-prereq-filter="l1">Level 1: Advanced</button>
+            <button type="button" data-prereq-filter="l2">Level 2: Professional</button>
+          </div>
+        </div>
+
+        <!-- Level 1 Group -->
+        <div class="cap-prereq-group" data-prereq-group="l1">
+          <div class="cap-lvhead cap-rv">
+            <span class="cap-pill" style="--cap-c:var(--cap-aqua)">Level 1</span>
+            <h3>CAP-Level-1: Advanced — one of the following routes:</h3>
+          </div>
+
+          <div class="row g-4 cap-rvg">
+            <div class="col-md-6 col-lg-4">
+              <article class="cap-box cap-lift cap-ticket">
+                <div class="cap-ticket__l" style="--cap-c:var(--cap-aqua)">A</div>
+                <div class="cap-ticket__r">
+                  <small>Route A · Degree</small>
+                  <h4>Bachelor's degree or higher in Accounting, Finance or Business</h4>
+                  <p><b>Relevant experience:</b> 4 years in accounting or finance</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <article class="cap-box cap-lift cap-ticket">
+                <div class="cap-ticket__l" style="--cap-c:var(--cap-sun)">B</div>
+                <div class="cap-ticket__r">
+                  <small>Route B · Technician / Diploma</small>
+                  <h4>Diploma or associate degree in Accounting, or technician qualification (e.g. AAT or CAT)</h4>
+                  <p><b>Relevant experience:</b> 6 years in accounting or finance</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <article class="cap-box cap-lift cap-ticket">
+                <div class="cap-ticket__l" style="--cap-c:var(--cap-pink)">D</div>
+                <div class="cap-ticket__r">
+                  <small>Route D · Partial Qualification</small>
+                  <h4>Partial completion of recognized professional accountancy qualification (e.g. CPA, ACCA, CA, CMA
+                    or CIMA), ≥ half of exams passed</h4>
+                  <p><b>Relevant experience:</b> 1 year in accounting or finance</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Level 2 Group -->
+        <div class="cap-prereq-group" data-prereq-group="l2">
+          <div class="cap-lvhead cap-rv">
+            <span class="cap-pill" style="--cap-c:var(--cap-sun)">Level 2</span>
+            <h3>CAP-Level-2: Professional — one of the following routes:</h3>
+          </div>
+
+          <div class="row g-4 cap-rvg">
+            <div class="col-md-6 col-lg-4">
+              <article class="cap-box cap-lift cap-ticket">
+                <div class="cap-ticket__l" style="--cap-c:var(--cap-mint)">A</div>
+                <div class="cap-ticket__r">
+                  <small>Route A · Progression</small>
+                  <h4>CAP-Level-1 completed</h4>
+                  <p><b>Relevant experience:</b> Total 7 years' experience in Finance/Accounting where 3 years in
+                    Managerial/Supervisory Role</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <article class="cap-box cap-lift cap-ticket">
+                <div class="cap-ticket__l" style="--cap-c:var(--cap-orange)">B</div>
+                <div class="cap-ticket__r">
+                  <small>Route B · Direct Entry Degree</small>
+                  <h4>Direct entry: Bachelor's degree or higher in Accounting or Finance</h4>
+                  <p><b>Relevant experience:</b> 10 years in accounting or finance, including at least 3 in a
+                    supervisory or managerial role</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <article class="cap-box cap-lift cap-ticket">
+                <div class="cap-ticket__l" style="--cap-c:var(--cap-indigo);color:#fff">C</div>
+                <div class="cap-ticket__r">
+                  <small>Route C · Direct Entry Professional</small>
+                  <h4>Direct entry: Any professional qualification from recognized Accounting/Finance body (e.g. CPA,
+                    ACCA, CA, CMA or CIMA)</h4>
+                  <p><b>Relevant experience:</b> 4 years post-qualification, including at least 2 in a supervisory or
+                    managerial role</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Definitions -->
+        <div class="cap-box cap-defs cap-rv">
+          <p><strong>Relevant experience:</strong> Paid work in financial accounting and reporting, management
+            accounting, audit and assurance, tax, treasury, accounting systems or public practice.</p>
+          <p><strong>Supervisory or managerial experience:</strong> Accountability for people, a budget, a reporting
+            cycle or an accounting process.</p>
+        </div>
+
+        <!-- Evidence & Verification Stats -->
+        <div class="row g-4 mt-2 cap-rvg">
+          <div class="col-lg-6">
+            <div class="cap-box cap-evid">
+              <h3>Application evidence</h3>
+              <ul class="cap-check mt-3">
+                <li>Proof of education or professional membership</li>
+                <li>A structured experience record, attested by a current or former employer or line manager</li>
+                <li>A signed declaration accepting the AIFAP Code of Conduct (Section 9)</li>
+                <li>A declaration of any criminal conviction, regulatory sanction or professional disciplinary finding
+                  relevant to accounting or financial roles</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="cap-box cap-bigstat" style="background:var(--cap-sun)">
+              <b><span data-cap-count="10">10</span>%</b>
+              <h4>Verification</h4>
+              <p>AIFAP reviews every application and verifies a random sample of at least 10%, plus any doubtful
+                evidence, directly with the attesting employer or awarding institution. A false declaration leads to
+                refusal or withdrawal.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="cap-box cap-bigstat" style="background:var(--cap-aqua)">
+              <b><span data-cap-count="12">12</span><small class="fs-2"> mo</small></b>
+              <h4>Eligibility period</h4>
+              <p>Once approved, an applicant has 12 months to sit the exam.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. ASSESSMENT CRITERIA ==================== -->
+    <section class="cap-sec" id="sec-criteria">
+      <div class="container container-xxl">
+        <div class="cap-num cap-rv" style="--cap-c:var(--cap-mint)"><b>05</b>Assessment Criteria</div>
+        <h2 class="cap-title cap-rv">Explore every <mark style="--cap-c:var(--cap-mint)">criterion</mark></h2>
+        <p class="cap-lede cap-rv">
+          Each domain has a competence statement, weighted assessment criteria and performance indicators. Criterion
+          weights are the number of scored exam items drawn from that criterion at each level; a dash means the
+          criterion is not assessed at that level.
+        </p>
+
+        <!-- Domain Selector Tabs -->
+        <div class="cap-dpick cap-rv" role="tablist" aria-label="Choose a CAP domain">
+          <button type="button" role="tab" aria-selected="true" aria-controls="cap-dp-d1" class="cap-on"
+            data-cap-dom="d1" style="--cap-c:#f8e3e9"><i></i>D1 Assurance &amp; Governance</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="cap-dp-d2" data-cap-dom="d2"
+            style="--cap-c:var(--cap-aqua)"><i></i>D2 Statutory Reporting</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="cap-dp-d3" data-cap-dom="d3"
+            style="--cap-c:var(--cap-coral)"><i></i>D3 Stewardship &amp; Ethics</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="cap-dp-d4" data-cap-dom="d4"
+            style="--cap-c:var(--cap-sun)"><i></i>D4 Enterprise Performance</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="cap-dp-d5" data-cap-dom="d5"
+            style="--cap-c:var(--cap-mint)"><i></i>D5 Tax &amp; Treasury</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="cap-dp-d6" data-cap-dom="d6"
+            style="--cap-c:var(--cap-lime)"><i></i>D6 Smart Finance &amp; Strategy</button>
+        </div>
+
+        <!-- D1 Panel -->
+        <div class="cap-dpanel cap-on" id="cap-dp-d1" role="tabpanel" style="--cap-c:#f8e3e9">
+          <div class="cap-box cap-dpanel__head">
+            <small>D1</small>
+            <h3>Assurance and Governance</h3>
+            <p><strong>Competence statement.</strong> Protects the organization's assets and the integrity of its
+              reporting through effective internal control, constructive work with auditors and risk management aligned
+              with the board's risk appetite.</p>
+            <div class="cap-dpanel__w">
+              <span>Advanced 15%</span>
+              <span>Professional 18%</span>
+            </div>
+          </div>
+
+          <div class="cap-crit">
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D1.1</span>
+              <span class="cap-crit__txt">Design, operate and evaluate internal control over financial reporting using
+                the COSO framework and SOX-style certification</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:44.4%"></i></div><b>4</b>
+                </div>
+              </div>
+            </div>
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D1.2</span>
+              <span class="cap-crit__txt">Support internal and external audit, evaluate audit evidence and
+                misstatements, and work with the audit committee under ISA and PCAOB standards</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:44.4%"></i></div><b>4</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:44.4%"></i></div><b>4</b>
+                </div>
+              </div>
+            </div>
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D1.3</span>
+              <span class="cap-crit__txt">Identify, measure and manage financial and enterprise risks within the board's
+                risk appetite, using COSO ERM and ISO 31000</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:33.3%"></i></div><b>3</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+              </div>
+            </div>
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D1.4</span>
+              <span class="cap-crit__txt">Prevent, detect and respond to fraud and the manipulation of financial
+                reporting</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:33.3%"></i></div><b>3</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cap-box cap-pi">
+            <h4>Performance indicators</h4>
+            <ul class="cap-check">
+              <li>Locates the control failure in the right COSO component, including the control environment and
+                management override</li>
+              <li>Separates incompatible duties and prefers preventive controls where the risk warrants</li>
+              <li>Classifies control deficiencies correctly (deficiency, significant deficiency, material weakness) and
+                does not argue them down</li>
+              <li>Evaluates misstatements individually and in aggregate against materiality</li>
+              <li>Recognizes red flags of fraud and earnings management in data and responds proportionately</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- D2 Panel -->
+        <div class="cap-dpanel" id="cap-dp-d2" role="tabpanel" style="--cap-c:var(--cap-aqua)">
+          <div class="cap-box cap-dpanel__head">
+            <small>D2</small>
+            <h3>Statutory Reporting</h3>
+            <p><strong>Competence statement.</strong> Produces, reviews and interprets financial statements that are
+              accurate, compliant with IFRS Accounting Standards or US GAAP, and useful to investors and other users.
+            </p>
+            <div class="cap-dpanel__w">
+              <span>Advanced 25%</span>
+              <span>Professional 22%</span>
+            </div>
+          </div>
+
+          <div class="cap-crit">
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D2.1</span>
+              <span class="cap-crit__txt">Recognize and measure transactions under IFRS and US GAAP, including revenue,
+                inventories, property, plant and equipment, leases, provisions and contingencies</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:100%"></i></div><b>9</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:44.4%"></i></div><b>4</b>
+                </div>
+              </div>
+            </div>
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D2.2</span>
+              <span class="cap-crit__txt">Account for financial instruments, impairment, employee benefits and
+                share-based payment</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:66.7%"></i></div><b>6</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:66.7%"></i></div><b>6</b>
+                </div>
+              </div>
+            </div>
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D2.3</span>
+              <span class="cap-crit__txt">Prepare consolidated financial statements, including business combinations,
+                non-controlling interests, associates, joint arrangements and foreign operations</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:66.7%"></i></div><b>6</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:77.8%"></i></div><b>7</b>
+                </div>
+              </div>
+            </div>
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D2.4</span>
+              <span class="cap-crit__txt">Prepare cash flow statements and disclosures, and analyze financial
+                statements, including key IFRS–US GAAP differences and quality of earnings</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:44.4%"></i></div><b>4</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cap-box cap-pi">
+            <h4>Performance indicators</h4>
+            <ul class="cap-check">
+              <li>Applies the correct standard and measurement basis, and calculates the result without common errors
+                such as missed allocations, wrong measurement bases or incomplete eliminations</li>
+              <li>Exercises judgment in estimates and policy choices, and documents a defensible basis</li>
+              <li>Explains how key IFRS–US GAAP differences change reported results</li>
+              <li>Reads through reported earnings to cash flow and quality of earnings</li>
+              <li>Distinguishes changes in accounting policy, changes in estimate and prior-period errors, and treats
+                each correctly</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- D3 Panel -->
+        <div class="cap-dpanel" id="cap-dp-d3" role="tabpanel" style="--cap-c:var(--cap-coral)">
+          <div class="cap-box cap-dpanel__head cap-dpanel__head--light">
+            <small>D3</small>
+            <h3>Stewardship and Ethics</h3>
+            <p><strong>Competence statement.</strong> Acts with integrity and objectivity, identifies and resolves
+              ethical threats, supports good governance and responds to wrongdoing in the public interest.</p>
+            <div class="cap-dpanel__w">
+              <span>Advanced 10%</span>
+              <span>Professional 12%</span>
+            </div>
+          </div>
+
+          <div class="cap-crit">
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D3.1</span>
+              <span class="cap-crit__txt">Identify threats to the fundamental principles of the IESBA Code and apply
+                appropriate safeguards</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:44.4%"></i></div><b>4</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:33.3%"></i></div><b>3</b>
+                </div>
+              </div>
+            </div>
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D3.2</span>
+              <span class="cap-crit__txt">Respond to non-compliance with laws and regulations (NOCLAR) and escalate
+                appropriately</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:22.2%"></i></div><b>2</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:44.4%"></i></div><b>4</b>
+                </div>
+              </div>
+            </div>
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D3.3</span>
+              <span class="cap-crit__txt">Exercise professional skepticism and integrity in estimates, judgments and
+                reporting</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:22.2%"></i></div><b>2</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:33.3%"></i></div><b>3</b>
+                </div>
+              </div>
+            </div>
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D3.4</span>
+              <span class="cap-crit__txt">Support corporate governance arrangements, including the roles of the board
+                and audit committee and whistleblowing channels</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:22.2%"></i></div><b>2</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:22.2%"></i></div><b>2</b>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cap-box cap-pi">
+            <h4>Performance indicators</h4>
+            <ul class="cap-check">
+              <li>Names the type of threat correctly, for example self-interest, self-review, advocacy, familiarity or
+                intimidation</li>
+              <li>Chooses safeguards that reduce the threat to an acceptable level, or declines the action</li>
+              <li>Escalates through management and those charged with governance before considering external disclosure
+                or resignation</li>
+              <li>Bases estimates on evidence, not on targets, bonuses or pressure from management</li>
+              <li>Recognizes that legality alone does not make an action ethical or aligned with board policy</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- D4 Panel -->
+        <div class="cap-dpanel" id="cap-dp-d4" role="tabpanel" style="--cap-c:var(--cap-sun)">
+          <div class="cap-box cap-dpanel__head">
+            <small>D4</small>
+            <h3>Enterprise Performance</h3>
+            <p><strong>Competence statement.</strong> Provides costing, planning and performance information that helps
+              managers price, plan, control and decide, and measures performance in ways that drive the right behavior.
+            </p>
+            <div class="cap-dpanel__w">
+              <span>Advanced 20%</span>
+              <span>Professional 15%</span>
+            </div>
+          </div>
+
+          <div class="cap-crit">
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D4.1</span>
+              <span class="cap-crit__txt">Apply costing systems, including absorption, marginal, activity-based and
+                standard costing</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:66.7%"></i></div><b>6</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:22.2%"></i></div><b>2</b>
+                </div>
+              </div>
+            </div>
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D4.2</span>
+              <span class="cap-crit__txt">Prepare budgets and rolling forecasts, and analyze variances, including flexed
+                budgets and planning and operational variances</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:66.7%"></i></div><b>6</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:33.3%"></i></div><b>3</b>
+                </div>
+              </div>
+            </div>
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D4.3</span>
+              <span class="cap-crit__txt">Use relevant costs and cost–volume–profit analysis for pricing, make-or-buy,
+                limiting-factor and product or customer decisions</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:44.4%"></i></div><b>4</b>
+                </div>
+              </div>
+            </div>
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D4.4</span>
+              <span class="cap-crit__txt">Design and evaluate performance measures, including divisional performance,
+                transfer pricing, KPIs, balanced scorecards and economic profit</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:33.3%"></i></div><b>3</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:66.7%"></i></div><b>6</b>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cap-box cap-pi">
+            <h4>Performance indicators</h4>
+            <ul class="cap-check">
+              <li>Uses relevant, not sunk or allocated, costs in decisions, and includes opportunity costs of scarce
+                resources</li>
+              <li>Flexes budgets before analyzing variances and separates controllable from uncontrollable causes</li>
+              <li>Interprets variances as causes to investigate, not just numbers to report</li>
+              <li>Chooses measures that drive the intended behavior and avoid goal-congruence failures</li>
+              <li>Sets transfer prices that support group-optimal decisions and respect tax rules</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- D5 Panel -->
+        <div class="cap-dpanel" id="cap-dp-d5" role="tabpanel" style="--cap-c:var(--cap-mint)">
+          <div class="cap-box cap-dpanel__head">
+            <small>D5</small>
+            <h3>Tax and Treasury</h3>
+            <p><strong>Competence statement.</strong> Manages the organization's tax position lawfully and efficiently,
+              and secures the cash, liquidity and funding it needs while controlling financial market risks.</p>
+            <div class="cap-dpanel__w">
+              <span>Advanced 18%</span>
+              <span>Professional 15%</span>
+            </div>
+          </div>
+
+          <div class="cap-crit">
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D5.1</span>
+              <span class="cap-crit__txt">Compute current and deferred tax and manage corporate tax compliance</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:33.3%"></i></div><b>3</b>
+                </div>
+              </div>
+            </div>
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D5.2</span>
+              <span class="cap-crit__txt">Assess international tax exposures, including transfer pricing, withholding
+                taxes and the global minimum tax</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:22.2%"></i></div><b>2</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:44.4%"></i></div><b>4</b>
+                </div>
+              </div>
+            </div>
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D5.3</span>
+              <span class="cap-crit__txt">Forecast cash and manage working capital and liquidity</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:77.8%"></i></div><b>7</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:33.3%"></i></div><b>3</b>
+                </div>
+              </div>
+            </div>
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D5.4</span>
+              <span class="cap-crit__txt">Evaluate sources of finance and the cost of capital, and identify and hedge
+                foreign exchange and interest rate exposures</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:44.4%"></i></div><b>4</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cap-box cap-pi">
+            <h4>Performance indicators</h4>
+            <ul class="cap-check">
+              <li>Identifies temporary differences correctly and recognizes deferred tax in the right statement</li>
+              <li>Keeps tax planning within the law, substance requirements and the board's tax risk appetite</li>
+              <li>Quantifies the cash effect of working capital changes correctly and evaluates the cost of trade credit
+              </li>
+              <li>Matches funding instruments to the duration and nature of the need</li>
+              <li>Prices and assesses hedges using parity relationships and their effective cost</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- D6 Panel -->
+        <div class="cap-dpanel" id="cap-dp-d6" role="tabpanel" style="--cap-c:var(--cap-lime)">
+          <div class="cap-box cap-dpanel__head">
+            <small>D6</small>
+            <h3>Smart Finance and Strategy</h3>
+            <p><strong>Competence statement.</strong> Runs accurate, well-controlled and data-driven accounting
+              processes, uses technology and AI responsibly, and applies investment and valuation analysis to advise
+              management on strategy and capital allocation.</p>
+            <div class="cap-dpanel__w">
+              <span>Advanced 12%</span>
+              <span>Professional 18%</span>
+            </div>
+          </div>
+
+          <div class="cap-crit">
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D6.1</span>
+              <span class="cap-crit__txt">Govern accounting systems, master data, IT general controls and process
+                automation, including the financial close</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:44.4%"></i></div><b>4</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:33.3%"></i></div><b>3</b>
+                </div>
+              </div>
+            </div>
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D6.2</span>
+              <span class="cap-crit__txt">Apply data analytics, forecasting methods and AI tools to accounting and
+                finance, and draw valid conclusions from data</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:33.3%"></i></div><b>3</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:33.3%"></i></div><b>3</b>
+                </div>
+              </div>
+            </div>
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D6.3</span>
+              <span class="cap-crit__txt">Appraise investments and value businesses using NPV, DCF and market
+                multiples</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+              </div>
+            </div>
+            <div class="cap-box cap-crit__row">
+              <span class="cap-crit__code">D6.4</span>
+              <span class="cap-crit__txt">Advise management on strategy, capital allocation, acquisitions and
+                restructuring as a business partner</span>
+              <div class="cap-crit__items">
+                <div class="cap-crit__lv cap-crit__na"><span>L-1</span>
+                  <div class="cap-crit__bar"><i style="width:0%"></i></div><b>—</b>
+                </div>
+                <div class="cap-crit__lv cap-crit__lv--2"><span>L-2</span>
+                  <div class="cap-crit__bar"><i style="width:77.8%"></i></div><b>7</b>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cap-box cap-pi">
+            <h4>Performance indicators</h4>
+            <ul class="cap-check">
+              <li>Fixes root causes in processes rather than adding manual effort or moving the problem elsewhere</li>
+              <li>Treats data ownership and quality as the foundation for reporting, analytics and AI, and keeps human
+                review over AI outputs</li>
+              <li>Distinguishes correlation from causation and chooses error measures suited to the decision</li>
+              <li>Uses NPV at the correct risk-adjusted rate, and bridges enterprise value to equity value completely
+              </li>
+              <li>Distinguishes value creation (return above the cost of capital) from accounting profit, EPS accretion
+                or growth alone</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="cap-crit-note">Note: A dash (—) indicates that criterion D6.4 is not assessed at CAP-Level-1
+          (Advanced).</p>
+
+        <!-- Criteria Summary -->
+        <div class="cap-sum cap-rvg">
+          <div class="cap-box cap-sum__card" style="background:var(--cap-aqua)">
+            <h4>CAP-Level-1</h4>
+            <div><b>6</b><span>Domains</span></div>
+            <div><b>23</b><span>Criteria assessed</span></div>
+            <div><b>100</b><span>Scored items</span></div>
+          </div>
+          <div class="cap-box cap-sum__card" style="background:var(--cap-lime)">
+            <h4>CAP-Level-2</h4>
+            <div><b>6</b><span>Domains</span></div>
+            <div><b>24</b><span>Criteria assessed</span></div>
+            <div><b>100</b><span>Scored items</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. ASSESSMENT METHOD & EXAM ==================== -->
+    <section class="cap-sec cap-exam" id="sec-exam">
+      <div class="container container-xxl">
+        <div class="cap-num cap-rv" style="--cap-c:var(--cap-pink)"><b>06</b>Assessment Method &amp; Exam</div>
+        <h2 class="cap-title cap-rv">One proctored <mark style="--cap-c:var(--cap-pink)">exam</mark> per level</h2>
+        <p class="cap-lede cap-rv">
+          Each level is assessed by a single proctored, computer-based multiple-choice exam. Competence is inferred from
+          scenario-based items that require candidates to apply standards, calculate, analyze and choose the best
+          treatment or action, not to recall facts.
+        </p>
+
+        <!-- Exam Specification Table -->
+        <div class="cap-box cap-spec mt-4 mt-md-5 cap-rv">
+          <div class="table-responsive">
+            <table class="table mb-0">
+              <thead>
+                <tr>
+                  <th scope="col">Feature</th>
+                  <th scope="col">CAP-Level-1 (Advanced)</th>
+                  <th scope="col">CAP-Level-2 (Professional)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Scored items</td>
+                  <td>100</td>
+                  <td>100</td>
+                </tr>
+                <tr>
+                  <td>Unscored pretest items (not identified to candidates)</td>
+                  <td>Up to 20</td>
+                  <td>Up to 20</td>
+                </tr>
+                <tr>
+                  <td>Duration</td>
+                  <td>3 hours</td>
+                  <td>4 hours</td>
+                </tr>
+                <tr>
+                  <td>Cognitive mix (recall : application : analysis and judgment)</td>
+                  <td>10 : 55 : 35</td>
+                  <td>0 : 35 : 65</td>
+                </tr>
+                <tr>
+                  <td>Item formats</td>
+                  <td>Single best answer, calculation, multiple response, 3–5 item case clusters</td>
+                  <td>Same, with extended group-reporting, audit and decision cases and "best next action" items</td>
+                </tr>
+                <tr>
+                  <td>Delivery</td>
+                  <td>Test center or online proctoring</td>
+                  <td>Test center or online proctoring</td>
+                </tr>
+                <tr>
+                  <td>Materials allowed</td>
+                  <td>On-screen financial calculator and formula sheet</td>
+                  <td>On-screen financial calculator and formula sheet</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Cognitive Mix & Passing Standard -->
+        <div class="row g-4 mt-2 cap-rvg">
+          <div class="col-lg-7">
+            <div class="cap-box cap-mix">
+              <h3>Cognitive mix</h3>
+              <h4>CAP-Level-1 (10 : 55 : 35)</h4>
+              <div class="cap-stack" role="img"
+                aria-label="Level 1 cognitive mix: 10% recall, 55% application, 35% analysis and judgment">
+                <span style="width:10%;background:var(--cap-sun)">10%</span>
+                <span style="width:55%;background:var(--cap-aqua)">55%</span>
+                <span style="width:35%;background:var(--cap-pink)">35%</span>
+              </div>
+
+              <h4>CAP-Level-2 (0 : 35 : 65)</h4>
+              <div class="cap-stack" role="img"
+                aria-label="Level 2 cognitive mix: 0% recall, 35% application, 65% analysis and judgment">
+                <span style="width:35%;background:var(--cap-aqua)">35%</span>
+                <span style="width:65%;background:var(--cap-pink)">65%</span>
+              </div>
+
+              <div class="cap-legend">
+                <span><i style="background:var(--cap-sun)"></i>Recall</span>
+                <span><i style="background:var(--cap-aqua)"></i>Application</span>
+                <span><i style="background:var(--cap-pink)"></i>Analysis &amp; Judgment</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="cap-box cap-pass" style="background:var(--cap-lime)">
+              <h3 class="fs-2 mb-0">Passing standard</h3>
+              <div class="cap-pass__row">
+                <b><span data-cap-count="70" style="font-size: 46px;">70</span>%</b>
+                <span>Passing mark</span>
+              </div>
+              <div class="cap-pass__row">
+                <b><span data-cap-count="80" style="font-size: 46px;">80</span>%+</b>
+                <span>Pass with distinction</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item Development -->
+        <h3 class="mt-5 mb-3 fs-2 text-white cap-rv">Item development</h3>
+        <ol class="cap-steps cap-rvg">
+          <li class="cap-box">Every item is linked to one assessment criterion and one cognitive level.</li>
+          <li class="cap-box">Written by a trained subject-matter expert, then independently reviewed for technical
+            accuracy, relevance, clarity, bias and currency of standards.</li>
+          <li class="cap-box">Distractors reflect real errors made in practice, such as a misapplied standard, missed
+            adjustment, wrong measurement basis or plausible second-best action.</li>
+          <li class="cap-box">New items are pretested unscored, and only items with acceptable difficulty and
+            discrimination become scored.</li>
+        </ol>
+
+        <!-- 4 Exam Policy Cards -->
+        <div class="row g-4 mt-2 cap-rvg">
+          <div class="col-md-6 col-lg-3">
+            <div class="cap-box cap-info">
+              <h4><span style="--cap-c:var(--cap-aqua)"><i class="fa-solid fa-chart-simple"
+                    aria-hidden="true"></i></span>Results</h4>
+              <p>Candidates receive a pass or fail decision with diagnostic feedback by domain (below, near or above
+                standard). Item-level answers are not released.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="cap-box cap-info">
+              <h4><span style="--cap-c:var(--cap-sun)"><i class="fa-solid fa-rotate"
+                    aria-hidden="true"></i></span>Retakes</h4>
+              <p>A candidate who fails may retake after 30 days, up to two attempts within any 12-month period. Each
+                attempt draws on a different exam form.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="cap-box cap-info">
+              <h4><span style="--cap-c:var(--cap-mint)"><i class="fa-solid fa-universal-access"
+                    aria-hidden="true"></i></span>Accommodations</h4>
+              <p>Candidates with a documented disability or medical condition may request adjustments, such as extra
+                time or assistive technology, without changing measured competence.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="cap-box cap-info">
+              <h4><span style="--cap-c:var(--cap-pink)"><i class="fa-solid fa-lock" aria-hidden="true"></i></span>Exam
+                security</h4>
+              <p>Photo ID verification, NDA, rotating item banks, randomized forms, proctoring and data forensics. No AI
+                tools or unauthorized aids allowed; misconduct cancels results.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Remote Examination -->
+        <div class="cap-remote cap-rv">
+          <div class="cap-remote__head">
+            <div>
+              <h3>Remote examination safeguards</h3>
+              <p>Online proctored exams must give confidence in exam integrity equivalent to a supervised test center.
+                AIFAP requires all six controls:</p>
+            </div>
+            <div class="d-flex gap-2">
+              <button type="button" class="cap-btn cap-btn--sm cap-rem-prev" aria-label="Previous safeguard"><i
+                  class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+              <button type="button" class="cap-btn cap-btn--sm cap-rem-next" aria-label="Next safeguard"><i
+                  class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+            </div>
+          </div>
+
+          <div class="swiper cap-swiper--remote">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="cap-box cap-rcard" style="--cap-c:var(--cap-aqua)">
+                  <b>01</b>
+                  <p>Identity verification against government-issued photo ID before the exam starts, with checks
+                    repeated during it.</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="cap-box cap-rcard" style="--cap-c:var(--cap-lime)">
+                  <b>02</b>
+                  <p>A room and desk scan, a single screen, and a lockdown browser that blocks other applications.</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="cap-box cap-rcard" style="--cap-c:var(--cap-sun)">
+                  <b>03</b>
+                  <p>Continuous video and audio monitoring by a live proctor, an AI-assisted proctor, or both.</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="cap-box cap-rcard" style="--cap-c:var(--cap-pink)">
+                  <b>04</b>
+                  <p>Encrypted delivery and storage of exam content and recordings, kept only as long as needed.</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="cap-box cap-rcard" style="--cap-c:var(--cap-mint)">
+                  <b>05</b>
+                  <p>Documented handling of technical failures, including rescheduling at no cost when the fault is not
+                    the candidate's.</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="cap-box cap-rcard" style="--cap-c:var(--cap-orange)">
+                  <b>06</b>
+                  <p>Human review of every AI-generated misconduct flag before any adverse action (Section 10 Appeals
+                    safeguards).</p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-pagination mt-4 position-static"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. CERTIFICATION, SURVEILLANCE & RECERTIFICATION ==================== -->
+    <section class="cap-sec" id="sec-certification">
+      <div class="container container-xxl">
+        <div class="cap-num cap-rv" style="--cap-c:var(--cap-aqua)"><b>07</b>Decision, Surveillance &amp;
+          Recertification</div>
+        <h2 class="cap-title cap-rv">The certification <mark style="--cap-c:var(--cap-aqua)">life cycle</mark></h2>
+        <p class="cap-lede cap-rv">
+          Impartial certification decisions, verifiable public credentials, annual surveillance, structured 3-year CPD
+          renewal and clear progression pathways.
+        </p>
+
+        <ol class="cap-life mt-5">
+          <li class="cap-lstep">
+            <span class="cap-life__dot" style="--cap-c:var(--cap-lime)"><i class="fa-solid fa-gavel"
+                aria-hidden="true"></i></span>
+            <div class="cap-box cap-life__card">
+              <h3>Certification decision</h3>
+              <p>A certification officer who took no part in the candidate's assessment makes the decision based on
+                three things: confirmed eligibility, a passing exam result and an accepted Code of Conduct declaration.
+                The decision cannot be delegated to a training provider.</p>
+            </div>
+          </li>
+
+          <li class="cap-lstep">
+            <span class="cap-life__dot" style="--cap-c:var(--cap-aqua)"><i class="fa-solid fa-certificate"
+                aria-hidden="true"></i></span>
+            <div class="cap-box cap-life__card">
+              <h3>Certificate &amp; public register</h3>
+              <p>Successful candidates receive a certificate and verifiable digital badge showing the name, designation
+                and level, certificate number, issue date and expiry date. They are added to AIFAP's public register.
+              </p>
+            </div>
+          </li>
+
+          <li class="cap-lstep">
+            <span class="cap-life__dot" style="--cap-c:var(--cap-sun)"><i class="fa-solid fa-calendar-check"
+                aria-hidden="true"></i></span>
+            <div class="cap-box cap-life__card">
+              <h3>Surveillance (annual)</h3>
+              <p class="mb-2">Each year, the certified person must:</p>
+              <ul class="cap-check">
+                <li>Confirm continued compliance with the Code of Conduct</li>
+                <li>Declare any new criminal, regulatory or disciplinary matters</li>
+                <li>Log continuing professional development (CPD) for the year</li>
+                <li>Pay the annual maintenance fee</li>
+              </ul>
+              <p class="mt-2 mb-0 fw-semibold">AIFAP audits at least 10% of annual returns against evidence.</p>
+            </div>
+          </li>
+
+          <li class="cap-lstep">
+            <span class="cap-life__dot" style="--cap-c:var(--cap-pink)"><i class="fa-solid fa-arrows-rotate"
+                aria-hidden="true"></i></span>
+            <div class="cap-box cap-life__card">
+              <h3>Recertification (every three years)</h3>
+              <p class="mb-3">Certification is renewed when the person meets all of these requirements:</p>
+              <div class="cap-box cap-table-box mb-3">
+                <div class="table-responsive">
+                  <table class="table cap-table mb-0">
+                    <thead>
+                      <tr>
+                        <th scope="col">Requirement</th>
+                        <th scope="col">Per year</th>
+                        <th scope="col">Per 3-year cycle</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><strong>Total CPD</strong></td>
+                        <td>20 hours</td>
+                        <td>60 hours</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Verifiable CPD</strong></td>
+                        <td>10 hours</td>
+                        <td>30 hours</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Ethics and governance CPD</strong></td>
+                        <td>4 hours</td>
+                        <td>12 hours</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Standards update CPD</strong> (IFRS, US GAAP, tax or auditing)</td>
+                        <td>4 hours</td>
+                        <td>12 hours</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Continued practice</strong></td>
+                        <td>—</td>
+                        <td>At least 24 months in a relevant accounting or finance role during the cycle</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <p class="mb-1">CPD must be relevant to the six competence domains and is reviewed for relevance, not only
+                hours.</p>
+              <p class="mb-0">A person who does not meet the continued-practice requirement may recertify by passing the
+                current exam for their level.</p>
+            </div>
+          </li>
+
+          <li class="cap-lstep">
+            <span class="cap-life__dot" style="--cap-c:var(--cap-coral);color:#fff"><i
+                class="fa-solid fa-hourglass-half" aria-hidden="true"></i></span>
+            <div class="cap-box cap-life__card">
+              <h3>Lapse &amp; reinstatement</h3>
+              <p>A person who misses the renewal deadline has a <strong>90-day grace period</strong>, during which they
+                may not use the designation. After that, certification expires. Reinstatement within 12 months requires
+                completing the missing requirements; after 12 months, the person must re-apply and pass the exam.</p>
+            </div>
+          </li>
+
+          <li class="cap-lstep">
+            <span class="cap-life__dot" style="--cap-c:var(--cap-mint)"><i class="fa-solid fa-arrow-trend-up"
+                aria-hidden="true"></i></span>
+            <div class="cap-box cap-life__card">
+              <h3>Progression</h3>
+              <p>A CAP-Level-1 holder who certifies at Level 2 moves to a new three-year cycle from the Level 2 issue
+                date. A CAP-Level-2 holder who later meets the <strong>CCFO</strong> prerequisites may apply for the
+                CCFO credential.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== 8. SUSPENSION, WITHDRAWAL, SCOPE CHANGE & MARKS ==================== -->
+    <section class="cap-sec pt-0" id="sec-marks">
+      <div class="container container-xxl">
+        <div class="cap-num cap-rv" style="--cap-c:var(--cap-orange)"><b>08</b>Suspension, Withdrawal &amp; Marks</div>
+        <h2 class="cap-title cap-rv">Protecting the <mark style="--cap-c:var(--cap-orange)">designation</mark></h2>
+        <p class="cap-lede cap-rv">
+          Clear enforcement rules for suspension, withdrawal, scope changes and proper use of certificates and marks.
+        </p>
+
+        <div class="row g-4 mt-4 cap-rvg">
+          <div class="col-lg-6">
+            <div class="cap-box cap-card h-100" style="background:#fce8ed">
+              <span class="cap-pill mb-3" style="--cap-c:var(--cap-sun)">Up to 6 months</span>
+              <h3>Suspension</h3>
+              <p class="mb-3">AIFAP may suspend certification for up to six months when:</p>
+              <ul class="cap-check cap-check--x">
+                <li>Annual surveillance requirements or fees are not met</li>
+                <li>A complaint or investigation raises a credible concern about conduct or competence</li>
+                <li>The certified person misuses the certificate or designation</li>
+              </ul>
+              <p class="mt-3 mb-0 fw-semibold">During suspension, the person must not use the designation, and the
+                public register shows the status as suspended.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="cap-box cap-card h-100" style="background:#f8e3e9">
+              <span class="cap-pill mb-3" style="--cap-c:var(--cap-coral);color:#fff">Immediate revocation</span>
+              <h3>Withdrawal</h3>
+              <p class="mb-3">AIFAP withdraws certification when:</p>
+              <ul class="cap-check cap-check--x">
+                <li>A disciplinary panel finds a serious breach of the Code of Conduct</li>
+                <li>The person is convicted of a crime involving fraud, dishonesty or financial misconduct, or is barred
+                  by a regulator or professional body from accounting or finance roles</li>
+                <li>Application or exam misconduct is discovered, including false experience claims</li>
+                <li>The cause of a suspension is not resolved in time</li>
+              </ul>
+              <p class="mt-3 mb-0 fw-semibold">Must stop using the designation, certificate and badge immediately.
+                Re-application is possible only after a period set by the disciplinary panel.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="cap-box cap-card h-100" style="background:#eaf1f9">
+              <span class="cap-pill mb-3" style="--cap-c:var(--cap-aqua)">Upward only</span>
+              <h3>Scope change</h3>
+              <p class="mb-0">
+                The scope of a certification changes only through the scheme's own rules: a CAP-Level-1 holder extends
+                scope by meeting the Level 2 prerequisites and passing the Level 2 exam. <strong>Scope is never reduced
+                  from Level 2 to Level 1</strong> to avoid surveillance, recertification or disciplinary requirements.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="cap-box cap-card h-100" style="background:var(--cap-ink);color:#fff">
+              <span class="cap-pill mb-3" style="--cap-c:var(--cap-lime);color:var(--cap-ink)">Strict Mark Rules</span>
+              <h3 class="text-white">Use of certificates and marks</h3>
+              <ul class="cap-check mt-3 cap-check--dark">
+                <li><strong>Only persons who completed Level-2 may use "CAP".</strong></li>
+                <li>The designation applies to the person, never to an employer, product or training course.</li>
+                <li>Training providers may not state or imply that their courses lead to, guarantee or are required for
+                  certification.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. CODE OF CONDUCT ==================== -->
+    <section class="cap-sec cap-code" id="sec-code">
+      <div class="container container-xxl">
+        <div class="cap-num cap-rv" style="--cap-c:var(--cap-sun)"><b>09</b>Code of Conduct</div>
+        <h2 class="cap-title cap-rv">Five principles, <mark style="--cap-c:var(--cap-sun)">one standard</mark></h2>
+        <p class="cap-lede cap-rv">
+          Every candidate and certified person signs and follows this code, which is aligned with the five fundamental
+          principles of the IESBA Code.
+        </p>
+
+        <div class="row g-5 mt-1 align-items-center">
+          <div class="col-lg-6">
+            <div class="ccs-deck">
+              <div class="swiper ccs-swiper--deck">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <div class="ccs-box ccs-pcard" style="background-color: #eaf1f9 !important;">
+                      <span class="ccs-pcard__n">01</span>
+                      <h3>Integrity</h3>
+                      <p>Be straightforward and honest in all professional and business relationships, and never be
+                        associated with records, reports or information that are false or misleading.</p>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="ccs-box ccs-pcard" style="background-color: #dce9f7 !important;">
+                      <span class="ccs-pcard__n">02</span>
+                      <h3>Objectivity</h3>
+                      <p>Do not allow bias, conflicts of interest or undue influence to override professional judgment.
+                        Disclose conflicts to those charged with governance.</p>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="ccs-box ccs-pcard" style="background-color: #fce8ed !important;">
+                      <span class="ccs-pcard__n">03</span>
+                      <h3>Professional competence and due care</h3>
+                      <p>Keep competence current with changes in standards and practice, act diligently and work within
+                        the limits of one's expertise.</p>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="ccs-box ccs-pcard" style="background-color: #dce9f7 !important;">
+                      <span class="ccs-pcard__n">04</span>
+                      <h3>Confidentiality</h3>
+                      <p>Protect confidential information and never use it for personal advantage, including trading on
+                        inside information.</p>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="ccs-box ccs-pcard" style="background-color: #d12250 !important;">
+                      <span class="ccs-pcard__n">05</span>
+                      <h3>Professional behavior</h3>
+                      <p>Comply with laws and regulations, and avoid conduct that discredits the profession.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="ccs-deck__hint">← Swipe through the principles →</p>
+            </div>
+          </div>
+          <div class="col-lg-6 ccs-rv">
+            <div class="cap-box cap-commit mt-4 cap-rv">
+              <h3>Certified persons also commit to:</h3>
+              <ul class="cap-check mt-3">
+                <li>Respond to suspected fraud, bribery or other non-compliance by escalating within the organization
+                  and,
+                  where required, to the appropriate authority</li>
+                <li>Never misstate financial information, manipulate estimates or circumvent controls, and never
+                  pressure
+                  others to do so</li>
+                <li>Represent their certification accurately and use the designation only while it is current</li>
+                <li>Cooperate with any AIFAP investigation and report relevant convictions or sanctions within 30 days
+                </li>
+                <li>Keep AIFAP examination content confidential</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 10. SCHEME GOVERNANCE & SUMMARY CTA ==================== -->
+    <section class="cap-sec" id="sec-governance">
+      <div class="container container-xxl">
+        <div class="cap-num cap-rv" style="--cap-c:var(--cap-mint)"><b>10</b>Scheme Governance</div>
+        <h2 class="cap-title cap-rv">Records, <mark style="--cap-c:var(--cap-mint)">appeals</mark> &amp; complaints</h2>
+        <p class="cap-lede cap-rv">
+          Transparent governance guarantees candidate privacy, independent appeal review — including human oversight of
+          any AI-assisted flags — and timely complaint resolution.
+        </p>
+
+        <div class="row g-4 mt-4 cap-rvg">
+          <div class="col-lg-4">
+            <article class="cap-box cap-lift cap-gov h-100" style="--cap-c:var(--cap-aqua)">
+              <div class="cap-gov__head">
+                <span class="cap-pill">Data Protection</span>
+                <b>Cycle + 1</b>
+              </div>
+              <h3>Confidentiality and records</h3>
+              <p>
+                Candidate information is kept confidential and disclosed only with consent or where law requires.
+                Application, exam and certification records are kept for at least the certification cycle plus one
+                further cycle.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-lg-4">
+            <article class="cap-box cap-lift cap-gov h-100" style="--cap-c:var(--cap-sun)">
+              <div class="cap-gov__head">
+                <span class="cap-pill">Independent Panel</span>
+                <b>30d / 60d</b>
+              </div>
+              <h3>Appeals</h3>
+              <p>
+                A candidate or certified person may appeal any certification decision (eligibility, exam results, or
+                suspension) within <strong>30 days</strong>. An independent appeals panel responds within <strong>60
+                  days</strong>. Where AI contributed to the decision (e.g., proctoring flag or automated screening),
+                the panel reviews the underlying evidence itself and does not rely on the AI output. The panel's
+                decision is final within AIFAP.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-lg-4">
+            <article class="cap-box cap-lift cap-gov h-100" style="--cap-c:var(--cap-pink)">
+              <div class="cap-gov__head">
+                <span class="cap-pill">Public Trust</span>
+                <b>10 work days</b>
+              </div>
+              <h3>Complaints</h3>
+              <p>
+                Anyone may complain about a certified person's conduct or about AIFAP's certification process. AIFAP
+                acknowledges complaints within <strong>10 working days</strong>, investigates them and informs the
+                complainant of the outcome.
+              </p>
+            </article>
+          </div>
+        </div>
+
+
+        <section class="ccs-sec" id="ccs-apply">
+          <div class="container">
+            <div class="ccs-box ccs-cta ccs-rv">
+              <span class="ccs-cta__shape ccs-cta__shape--1"></span>
+              <span class="ccs-cta__shape ccs-cta__shape--2"></span>
+              <span class="ccs-cta__shape ccs-cta__shape--3"></span>
+              <span class="cap-pill mb-3" style="--cap-c:var(--cap-sun)">AIFAP/ISO/IEC 17024:2026/CAP</span>
+              <h2>Certified Accounting Professional (CAP)</h2>
+              <p> Competency-based personnel certification across six CAP ASSETS domains, two progressive tiers, and one
+                independent ISO/IEC 17024:2026 standard.</p>
+              <div class="ccs-cta__btns">
+                <a class="ccs-btn" href="#">Apply for certification →</a>
+                <a class="ccs-btn" href="/certificate/verify" style="--cap-c:var(--cap-sun)">Verify a certificate</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="cap-footer">
+    <div class="container container-xxl">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3">
+        <div>
+          <strong class="d-block fs-5">Certified Accounting Professional (CAP) Certification Scheme</strong>
+          <small>American Institute of Finance &amp; Accounting Professional (AIFAP), USA · Reference: AIFAP/ISO/IEC
+            17024:2026/CAP</small>
+        </div>
+        <div class="d-flex flex-wrap gap-2">
+          <a href="#sec-overview" class="cap-pill" style="--cap-c:var(--cap-lime)">Overview</a>
+          <a href="#sec-framework" class="cap-pill" style="--cap-c:var(--cap-sun)">Framework</a>
+          <a href="#sec-criteria" class="cap-pill" style="--cap-c:var(--cap-mint)">Criteria</a>
+          <a href="#sec-exam" class="cap-pill" style="--cap-c:var(--cap-pink)">Exam</a>
+          <a href="#sec-governance" class="cap-pill" style="--cap-c:var(--cap-aqua)">Governance</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Go To Top Floating Button -->
+  <button type="button" class="cap-top-btn" id="capTopBtn" aria-label="Scroll back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Scripts: Bootstrap 5.3.9, Swiper, GSAP -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" crossorigin="anonymous"></script>
+
+  <script>
+    /* =========================================================
+   Certified Accounting Professional (CAP) Scheme
+   Interactive Controls, Charts & Scroll Sync
+   ========================================================= */
+    (function () {
+      'use strict';
+
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* ---------- 1. Scroll Progress Bar & Go-To-Top ---------- */
+      var progressBar = document.getElementById('capProgress');
+      var topBtn = document.getElementById('capTopBtn');
+
+      function updateScrollUI() {
+        var doc = document.documentElement;
+        var scrollTop = window.scrollY || doc.scrollTop || 0;
+        var maxScroll = (doc.scrollHeight - doc.clientHeight) || 1;
+        var pct = Math.min(100, Math.max(0, (scrollTop / maxScroll) * 100));
+        if (progressBar) {
+          progressBar.style.width = pct.toFixed(2) + '%';
+        }
+        if (topBtn) {
+          topBtn.classList.toggle('show', scrollTop > 360);
+        }
+      }
+
+      window.addEventListener('scroll', updateScrollUI, { passive: true });
+      updateScrollUI();
+
+      if (topBtn) {
+        topBtn.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+        });
+      }
+
+      /* ---------- 2. Active Section Highlighting (Navbar, Drawer & Rail) ---------- */
+      var navLinks = Array.prototype.slice.call(document.querySelectorAll('#cap-nav-links .nav-link'));
+      var drawerLinks = Array.prototype.slice.call(document.querySelectorAll('.cap-drawer-links a'));
+      var railLinks = Array.prototype.slice.call(document.querySelectorAll('#capRail a'));
+      var sections = Array.prototype.slice.call(document.querySelectorAll('main > section[id]'));
+
+      function setActiveSection(id) {
+        var href = '#' + id;
+        navLinks.forEach(function (a) {
+          a.classList.toggle('active', a.getAttribute('href') === href);
+        });
+        drawerLinks.forEach(function (a) {
+          a.classList.toggle('active', a.getAttribute('href') === href);
+        });
+        railLinks.forEach(function (a) {
+          a.classList.toggle('cap-on', a.getAttribute('href') === href);
+        });
+      }
+
+      if ('IntersectionObserver' in window && sections.length) {
+        var secObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              setActiveSection(entry.target.id);
+            }
+          });
+        }, { rootMargin: '-28% 0px -60% 0px', threshold: 0.01 });
+
+        sections.forEach(function (sec) {
+          secObserver.observe(sec);
+        });
+      }
+
+      /* ---------- 3. Section 2: JTA Level Highlight Selection ---------- */
+      var jtaButtons = Array.prototype.slice.call(document.querySelectorAll('[data-jta-filter]'));
+      var jtaTable = document.getElementById('capJtaTable');
+
+      jtaButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var mode = btn.getAttribute('data-jta-filter');
+          jtaButtons.forEach(function (b) { b.classList.toggle('cap-on', b === btn); });
+          if (!jtaTable) return;
+          jtaTable.classList.remove('is-focus-l1', 'is-focus-l2');
+          if (mode === 'l1') jtaTable.classList.add('is-focus-l1');
+          if (mode === 'l2') jtaTable.classList.add('is-focus-l2');
+        });
+      });
+
+      /* ---------- 4. Section 3: Domain Weights Level Toggle + SVG Donut ---------- */
+      var weightButtons = Array.prototype.slice.call(document.querySelectorAll('[data-cap-level]'));
+      var weightBars = Array.prototype.slice.call(document.querySelectorAll('#capWeightBars .cap-wbar'));
+      var donutSvg = document.getElementById('capDonutSvg');
+      var donutLabel = document.getElementById('capDonutLabel');
+      var donutColors = ['#f8e3e9', '#dce9f7', '#B31942', '#fce8ed', '#e7eff8', '#eaf1f9'];
+      var donutCircles = [];
+
+      if (donutSvg) {
+        var radius = 46;
+        var circumference = 2 * Math.PI * radius;
+        weightBars.forEach(function (_, idx) {
+          var circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+          circle.setAttribute('cx', '60');
+          circle.setAttribute('cy', '60');
+          circle.setAttribute('r', String(radius));
+          circle.setAttribute('stroke', donutColors[idx % donutColors.length]);
+          circle.setAttribute('stroke-dasharray', '0 ' + circumference.toFixed(2));
+          circle.setAttribute('stroke-dashoffset', '0');
+          donutSvg.appendChild(circle);
+          donutCircles.push(circle);
+        });
+      }
+
+      function renderWeights(levelIdx) {
+        var values = weightBars.map(function (row) {
+          var parts = (row.getAttribute('data-cap-w') || '0,0').split(',');
+          return parseFloat(parts[levelIdx]) || 0;
+        });
+
+        var maxVal = Math.max.apply(null, values) || 25;
+
+        weightBars.forEach(function (row, idx) {
+          var val = values[idx];
+          var fill = row.querySelector('.cap-wbar__fill');
+          var label = row.querySelector('.cap-wbar__v');
+          if (fill) {
+            fill.style.width = ((val / maxVal) * 100).toFixed(1) + '%';
+          }
+          if (label) {
+            label.textContent = val + '%';
+          }
+        });
+
+        if (donutCircles.length) {
+          var radius = 46;
+          var circumference = 2 * Math.PI * radius;
+          var cumulative = 0;
+          values.forEach(function (val, idx) {
+            var segLen = (val / 100) * circumference;
+            var gap = Math.max(0, segLen - 1.5);
+            donutCircles[idx].setAttribute('stroke-dasharray', gap.toFixed(2) + ' ' + circumference.toFixed(2));
+            donutCircles[idx].setAttribute('stroke-dashoffset', (-cumulative).toFixed(2));
+            cumulative += segLen;
+          });
+        }
+
+        if (donutLabel) {
+          donutLabel.textContent = levelIdx === 0 ? 'Advanced (L-1)' : 'Professional (L-2)';
+        }
+      }
+
+      weightButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var idx = parseInt(btn.getAttribute('data-cap-level'), 10) || 0;
+          weightButtons.forEach(function (b) { b.classList.toggle('cap-on', b === btn); });
+          renderWeights(idx);
+        });
+      });
+
+      if (weightBars.length) {
+        renderWeights(0);
+      }
+
+      /* ---------- 5. Section 4: Prerequisites Level Filter ---------- */
+      var prereqButtons = Array.prototype.slice.call(document.querySelectorAll('[data-prereq-filter]'));
+      var prereqGroups = Array.prototype.slice.call(document.querySelectorAll('[data-prereq-group]'));
+
+      prereqButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-prereq-filter');
+          prereqButtons.forEach(function (b) { b.classList.toggle('cap-on', b === btn); });
+          prereqGroups.forEach(function (grp) {
+            var grpId = grp.getAttribute('data-prereq-group');
+            var show = (filter === 'all' || filter === grpId);
+            grp.style.display = show ? '' : 'none';
+          });
+        });
+      });
+
+      /* ---------- 6. Section 5: Interactive Domain Criteria Tabs ---------- */
+      var domButtons = Array.prototype.slice.call(document.querySelectorAll('[data-cap-dom]'));
+      var domPanels = Array.prototype.slice.call(document.querySelectorAll('.cap-dpanel'));
+
+      domButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var targetId = 'cap-dp-' + btn.getAttribute('data-cap-dom');
+          domButtons.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle('cap-on', active);
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+          domPanels.forEach(function (panel) {
+            panel.classList.toggle('cap-on', panel.id === targetId);
+          });
+          if (window.ScrollTrigger) {
+            window.ScrollTrigger.refresh();
+          }
+        });
+      });
+
+      /* ---------- 7. Section 6: Remote Examination Swiper ---------- */
+      if (window.Swiper) {
+        var remSwiper = document.querySelector('.cap-swiper--remote');
+        if (remSwiper) {
+          new window.Swiper(remSwiper, {
+            slidesPerView: 1.05,
+            spaceBetween: 14,
+            grabCursor: true,
+            pagination: {
+              el: remSwiper.querySelector('.swiper-pagination'),
+              clickable: true
+            },
+            navigation: {
+              prevEl: '.cap-rem-prev',
+              nextEl: '.cap-rem-next'
+            },
+            breakpoints: {
+              420: { slidesPerView: 1.35, spaceBetween: 16 },
+              576: { slidesPerView: 2.05, spaceBetween: 18 },
+              992: { slidesPerView: 3.1, spaceBetween: 20 }
+            }
+          });
+        }
+      }
+
+      /* ---------- 8. Counters & Timeline Progress ---------- */
+      function animateCount(el) {
+        var target = parseFloat(el.getAttribute('data-cap-count'));
+        if (isNaN(target) || !window.gsap || reduce) {
+          el.textContent = target;
+          return;
+        }
+        var state = { v: 0 };
+        window.gsap.to(state, {
+          v: target,
+          duration: 1.1,
+          ease: 'power2.out',
+          onUpdate: function () {
+            el.textContent = Math.round(state.v);
+          }
+        });
+      }
+
+      var counters = Array.prototype.slice.call(document.querySelectorAll('[data-cap-count]'));
+      if ('IntersectionObserver' in window && counters.length) {
+        var cntObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              animateCount(entry.target);
+              cntObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.4 });
+        counters.forEach(function (c) { cntObserver.observe(c); });
+      }
+
+      /* ---------- 9. GSAP Motion Enhancements (Non-blocking) ---------- */
+      if (!window.gsap || reduce) {
+        var lifeFallback = document.querySelector('.cap-life');
+        if (lifeFallback) lifeFallback.style.setProperty('--cap-p', '1');
+        return;
+      }
+
+      var gsap = window.gsap;
+      if (window.ScrollTrigger) {
+        gsap.registerPlugin(window.ScrollTrigger);
+      }
+
+      gsap.from('.cap-hin', {
+        y: 28,
+        opacity: 0,
+        duration: 0.7,
+        stagger: 0.08,
+        ease: 'power3.out',
+        clearProps: 'transform,opacity'
+      });
+
+      if (window.ScrollTrigger) {
+        var life = document.querySelector('.cap-life');
+        if (life) {
+          window.ScrollTrigger.create({
+            trigger: life,
+            start: 'top 75%',
+            end: 'bottom 60%',
+            scrub: true,
+            onUpdate: function (st) {
+              life.style.setProperty('--cap-p', st.progress.toFixed(3));
+            }
+          });
+        }
+      }
+    })();
+
+  </script>
+  <script>
+
+    document.addEventListener('DOMContentLoaded', function () {
+
+      // Code of Conduct Swiper
+      const deck = document.querySelector('.ccs-swiper--deck');
+
+      if (deck && typeof Swiper !== 'undefined') {
+
+        new Swiper(deck, {
+          effect: 'cards',
+          grabCursor: true,
+          centeredSlides: true,
+          slidesPerView: 1,
+
+          cardsEffect: {
+            perSlideOffset: 9,
+            perSlideRotate: 3,
+            slideShadows: false,
+          },
+
+          autoplay: {
+            delay: 3500,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: true,
+          },
+
+          observer: true,
+          observeParents: true,
+        });
+
+      }
+
+    });
+
+  </script>
+</body>
+
+</html>
