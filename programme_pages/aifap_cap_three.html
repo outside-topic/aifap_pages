@@ -289,9 +289,32 @@
 
     /* ---------- Header & Navbar ---------- */
     .cap-header {
-      background: var(--light-bg);
-      border-bottom: var(--cap-bw) solid var(--gray-200);
+      /* width: min(760px, calc(100% - 24px)); */
+      width: fit-content;
+      /* margin: 12px auto 0; */
+      /* margin-left: auto; */
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: 12px;
+      box-shadow: var(--cap-sh);
       z-index: 1030;
+      position: fixed;
+      
+    }
+
+    @media only screen and (min-width: 992px){
+      .cap-header{
+        top: 50px;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+    }
+
+    .cap-header{
+      top: 50px;
+      left: auto;
+      right: 0;
+      transform: translate(0);
     }
 
     .cap-navbar {
@@ -354,7 +377,7 @@
     }
 
     .cap-burger[aria-expanded="true"] i {
-      transform: rotate(180deg);
+      transform: rotate(45deg);
     }
 
     @media (max-width: 991.98px) {
@@ -365,6 +388,11 @@
       .cap-menu {
         align-items: stretch;
         padding: 8px 0;
+        border-top: 1px solid var(--gray-200);
+        gap: 0;
+      }
+
+      .cap-menu .nav-item + .nav-item {
         border-top: 1px solid var(--gray-200);
       }
 
@@ -2548,14 +2576,14 @@
 <body class="cap-page" data-bs-spy="scroll" data-bs-target="#cap-nav-links" data-bs-offset="80" tabindex="0">
 
   <!-- ==================== PROGRAMME SECTION SUB-NAVIGATION ==================== -->
-  <header class="cap-header sticky-top">
+  <header class="cap-header mx-lg-auto">
     <nav class="navbar navbar-expand-lg cap-navbar" aria-label="Programme details sections">
       <div class="container container-xxl cap-header__in">
         <button class="cap-burger navbar-toggler d-lg-none ms-auto" type="button" data-bs-toggle="collapse"
           data-bs-target="#capDesktopNav" aria-controls="capDesktopNav" aria-expanded="false"
           aria-label="Toggle programme section navigation">
           <span>Programme sections</span>
-          <i class="fa-solid fa-chevron-down ms-2" aria-hidden="true"></i>
+          <i class="fa-solid fa-plus ms-2" aria-hidden="true"></i>
         </button>
 
         <div class="collapse navbar-collapse justify-content-center" id="capDesktopNav">
